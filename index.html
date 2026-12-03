@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nino Ombongi · Data & Software Engineer</title>
+<meta name="description" content="Nino Ombongi: data and full-stack software engineer in Durham, NC. Pipelines, APIs and web apps.">
+<style>
+  :root { --bg:#fbfaf7; --card:#fff; --ink:#191816; --muted:#64605a; --line:#e7e2d8; --accent:#1f5fd1; --chip:#eef2fb; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#131211; --card:#1c1b19; --ink:#ece8e1; --muted:#a29c92; --line:#302c27; --accent:#7ea2ff; --chip:#1e2433; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 56px 20px 64px; }
+  a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
+  header h1 { font-size: 2.4rem; line-height: 1.1; margin: 0 0 8px; letter-spacing: -.02em; }
+  header p.role { font-size: 1.2rem; color: var(--muted); margin: 0 0 18px; }
+  .links { display:flex; flex-wrap:wrap; gap:10px; }
+  .btn { display:inline-block; padding:8px 14px; border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--ink); font-size:.95rem; }
+  .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  h2 { font-size: .85rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); margin: 48px 0 14px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; display:flex; flex-direction:column; }
+  .card h3 { margin:0 0 6px; font-size:1.08rem; }
+  .card p { margin:0 0 12px; color:var(--muted); font-size:.95rem; flex:1; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px; }
+  .chip { background:var(--chip); border-radius:6px; padding:2px 8px; font-size:.78rem; }
+  .job { display:grid; grid-template-columns: 1fr auto; gap:2px 16px; padding:12px 0; border-bottom:1px solid var(--line); }
+  .job b { font-weight:600; } .job span { color:var(--muted); font-size:.92rem; } .job p { grid-column:1/-1; margin:4px 0 0; color:var(--muted); font-size:.95rem; }
+  .skills p { margin:4px 0; } .skills b { display:inline-block; min-width:120px; }
+  footer { margin-top:56px; color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Nino Ombongi</h1>
+  <p class="role">Data &amp; full-stack software engineer · Durham, NC · open to remote and Triangle roles</p>
+  <p>I build data pipelines and the apps on top of them: ingestion and ETL in Python, warehouses in PostgreSQL,
+     orchestration with Airflow, streaming with Kafka and Spark, and APIs and web apps in Node, React and Go.
+     B.S. in Computer Science, UNC Greensboro (2024).</p>
+  <div class="links">
+    <a class="btn primary" href="mailto:nombongi2@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/nino-ombongi-027325254/">LinkedIn</a>
+    <a class="btn" href="https://github.com/Nino-Prog">GitHub</a>
+    <a class="btn" href="mailto:nombongi2@gmail.com?subject=Resume%20request">Email me for my resume</a>
+  </div>
+</header>
+
+<h2>Data engineering</h2>
+<div class="grid">
+  <div class="card"><h3>Real-time crypto streaming platform</h3>
+    <p>Streams live prices from the CoinGecko API through Kafka, processes them with Spark Structured Streaming
+       (aggregations, anomaly detection), stores them in PostgreSQL and monitors them live in Grafana.</p>
+    <div class="chips"><span class="chip">Kafka</span><span class="chip">Spark</span><span class="chip">Airflow</span><span class="chip">PostgreSQL</span><span class="chip">Grafana</span></div>
+    <a href="https://github.com/Nino-Prog/real-time-streaming-platform">Code →</a></div>
+  <div class="card"><h3>HoopFlow: NBA stats ETL</h3>
+    <p>Pulls real game and player data from balldontlie.io, transforms it with pandas into a normalized
+       PostgreSQL schema, and charts rolling averages and efficiency in Grafana. Airflow-scheduled, Docker Compose.</p>
+    <div class="chips"><span class="chip">Python</span><span class="chip">pandas</span><span class="chip">Airflow</span><span class="chip">Docker</span></div>
+    <a href="https://github.com/Nino-Prog/hoopflow">Code →</a></div>
+  <div class="card"><h3>Demand forecasting</h3>
+    <p>End-to-end forecasting: a daily sales data generator, baseline vs. machine-learning models with
+       time-aware evaluation, and a deployed forecast API.</p>
+    <div class="chips"><span class="chip">Python</span><span class="chip">scikit-learn</span><span class="chip">time series</span><span class="chip">API</span></div>
+    <a href="https://github.com/Nino-Prog/demand-forecasting">Code →</a></div>
+</div>
+
+<h2>Software engineering</h2>
+<div class="grid">
+  <div class="card"><h3>regressly</h3>
+    <p>Regression tests for LLM prompts: write test cases in YAML, run them against real models, and fail CI
+       when a prompt or model change breaks behavior you care about.</p>
+    <div class="chips"><span class="chip">Python</span><span class="chip">CLI</span><span class="chip">CI</span><span class="chip">LLMs</span></div>
+    <a href="https://github.com/Nino-Prog/regressly">Code →</a></div>
+  <div class="card"><h3>Shortr</h3>
+    <p>A fast URL shortener and link-analytics service in Go: custom aliases, click tracking with GeoIP
+       country/city breakdown, JWT auth.</p>
+    <div class="chips"><span class="chip">Go</span><span class="chip">REST</span><span class="chip">JWT</span></div>
+    <a href="https://github.com/Nino-Prog/shortr">Code →</a></div>
+  <div class="card"><h3>Kubernetes microservices</h3>
+    <p>A URL shortener split into three independent services, containerized with Docker and orchestrated
+       with Kubernetes.</p>
+    <div class="chips"><span class="chip">Kubernetes</span><span class="chip">Docker</span><span class="chip">Node.js</span></div>
+    <a href="https://github.com/Nino-Prog/k8s-microservices">Code →</a></div>
+  <div class="card"><h3>AI content dashboard</h3>
+    <p>SaaS-style app: users sign up, generate content with the Claude API, edit it and save it to a personal
+       dashboard. bcrypt + JWT accounts.</p>
+    <div class="chips"><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">Claude API</span></div>
+    <a href="https://github.com/Nino-Prog/ai-content-dashboard">Code →</a></div>
+  <div class="card"><h3>Mise en Place</h3>
+    <p>Full-stack meal planner: weekly planner, searchable recipe library and auto-generated grocery lists.</p>
+    <div class="chips"><span class="chip">React</span><span class="chip">Express</span><span class="chip">PostgreSQL</span></div>
+    <a href="https://github.com/Nino-Prog/mise-en-place">Code →</a></div>
+</div>
+
+<h2>Experience</h2>
+<div class="job"><b>Freelance full-stack developer · various clients</b><span>Aug 2025 – now · remote</span>
+  <p>Custom web apps for early-stage startups and small businesses: React/Node front and back ends, PostgreSQL
+     APIs, AWS hosting with CI/CD, scoped directly with founders.</p></div>
+<div class="job"><b>Lead web developer · Ventag Apparel</b><span>Apr – Oct 2023 · Durham, NC</span>
+  <p>Led a custom Shopify storefront, built Node.js APIs syncing inventory and sales with third-party systems,
+     ran sprint planning and code reviews.</p></div>
+<div class="job"><b>Software engineer intern · NextGen Federal Systems</b><span>May – Aug 2023 · Morgantown, WV</span>
+  <p>Connected React UIs to Python and Node services; tuned queries and caching to cut API response times by 20%+.</p></div>
+
+<h2>Skills</h2>
+<div class="skills">
+  <p><b>Data</b> Python, SQL, PostgreSQL, Airflow, Kafka, Spark, pandas, ETL/ELT, star schemas, Grafana</p>
+  <p><b>Software</b> JavaScript/TypeScript, React, Node.js/Express, Go, REST APIs, JWT, MongoDB</p>
+  <p><b>Cloud & ops</b> AWS (EC2, S3, RDS), Docker, Kubernetes, Nginx, GitHub Actions CI/CD, Linux</p>
+</div>
+
+<footer>© 2026 Nino Ombongi · Built by hand, no tracking.</footer>
+</main>
+</body>
+</html>
