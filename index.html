@@ -48,6 +48,12 @@
 
 <h2>Data engineering</h2>
 <div class="grid">
+  <div class="card" style="border-color:var(--accent)"><h3>JobPulse: live US tech hiring tracker <span class="chip" style="background:var(--accent);color:#fff">LIVE</span></h3>
+    <p>Every morning an Airflow DAG snapshots ~250 companies' public job boards into PostgreSQL, dbt models and
+       tests it (staging → fact table → daily marts), and a dashboard of open, new and closed roles, remote share
+       and posted pay is published automatically.</p>
+    <div class="chips"><span class="chip">Airflow 3</span><span class="chip">dbt</span><span class="chip">PostgreSQL</span><span class="chip">Python</span></div>
+    <a href="jobpulse/">Live dashboard →</a> &nbsp; <a href="https://github.com/Nino-Prog/jobpulse">Code →</a></div>
   <div class="card"><h3>Real-time crypto streaming platform</h3>
     <p>Streams live prices from the CoinGecko API through Kafka, processes them with Spark Structured Streaming
        (aggregations, anomaly detection), stores them in PostgreSQL and monitors them live in Grafana.</p>
