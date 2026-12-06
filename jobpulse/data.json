@@ -1,5 +1,5 @@
 {
- "last": "2026-12-05",
+ "last": "2026-12-06",
  "days": [
   {
    "snapshot_date": "2026-12-03",
@@ -21,109 +21,117 @@
    "snapshot_date": "2026-12-05",
    "open": "14878",
    "new_": "281",
-   "closed": "313",
+   "closed": "310",
    "remote": "5142",
    "with_pay": "10620"
+  },
+  {
+   "snapshot_date": "2026-12-06",
+   "open": "14869",
+   "new_": "5",
+   "closed": "17",
+   "remote": "5142",
+   "with_pay": "10615"
   }
  ],
  "fam": [
   {
    "role_family": "Sales",
-   "open_postings": 3320,
-   "open_remote": 1264,
-   "new_postings": 50,
-   "closed_postings": 67
+   "open_postings": 3312,
+   "open_remote": 1262,
+   "new_postings": 0,
+   "closed_postings": 8
   },
   {
    "role_family": "Other",
-   "open_postings": 2303,
+   "open_postings": 2301,
    "open_remote": 600,
-   "new_postings": 87,
-   "closed_postings": 69
+   "new_postings": 0,
+   "closed_postings": 2
   },
   {
    "role_family": "Software engineering",
-   "open_postings": 2229,
-   "open_remote": 826,
-   "new_postings": 21,
-   "closed_postings": 24
+   "open_postings": 2228,
+   "open_remote": 827,
+   "new_postings": 1,
+   "closed_postings": 2
   },
   {
    "role_family": "Operations & strategy",
    "open_postings": 1215,
    "open_remote": 283,
-   "new_postings": 16,
-   "closed_postings": 17
+   "new_postings": 0,
+   "closed_postings": 0
   },
   {
    "role_family": "Other engineering",
-   "open_postings": 1213,
+   "open_postings": 1215,
    "open_remote": 359,
-   "new_postings": 17,
-   "closed_postings": 15
+   "new_postings": 0,
+   "closed_postings": 1
   },
   {
    "role_family": "People, finance & legal",
    "open_postings": 941,
-   "open_remote": 338,
-   "new_postings": 22,
-   "closed_postings": 16
+   "open_remote": 339,
+   "new_postings": 1,
+   "closed_postings": 1
   },
   {
    "role_family": "Product & design",
-   "open_postings": 900,
+   "open_postings": 898,
    "open_remote": 343,
-   "new_postings": 19,
-   "closed_postings": 15
+   "new_postings": 0,
+   "closed_postings": 2
   },
   {
    "role_family": "Data science & ML",
    "open_postings": 665,
    "open_remote": 265,
-   "new_postings": 11,
-   "closed_postings": 6
+   "new_postings": 0,
+   "closed_postings": 0
   },
   {
    "role_family": "Marketing",
    "open_postings": 624,
    "open_remote": 254,
-   "new_postings": 17,
-   "closed_postings": 34
+   "new_postings": 0,
+   "closed_postings": 0
   },
   {
    "role_family": "Customer",
    "open_postings": 508,
    "open_remote": 200,
-   "new_postings": 10,
-   "closed_postings": 19
+   "new_postings": 0,
+   "closed_postings": 0
   },
   {
    "role_family": "Security",
    "open_postings": 507,
    "open_remote": 230,
-   "new_postings": 6,
-   "closed_postings": 25
+   "new_postings": 0,
+   "closed_postings": 0
   },
   {
    "role_family": "Platform, DevOps & SRE",
-   "open_postings": 193,
+   "open_postings": 196,
    "open_remote": 78,
-   "new_postings": 0,
-   "closed_postings": 1
+   "new_postings": 3,
+   "closed_postings": 0
   },
   {
    "role_family": "Data engineering",
    "open_postings": 165,
    "open_remote": 71,
-   "new_postings": 1,
+   "new_postings": 0,
    "closed_postings": 0
   },
   {
    "role_family": "Analytics & BI",
-   "open_postings": 95,
+   "open_postings": 94,
    "open_remote": 31,
-   "new_postings": 4,
-   "closed_postings": 5
+   "new_postings": 0,
+   "closed_postings": 1
   }
  ],
  "pay": [
@@ -134,13 +142,13 @@
   },
   {
    "role_family": "Software engineering",
-   "n": "1772",
+   "n": "1770",
    "mid": 229414.0
   },
   {
    "role_family": "Product & design",
-   "n": "673",
-   "mid": 225792.0
+   "n": "672",
+   "mid": 225646.0
   },
   {
    "role_family": "Security",
@@ -149,7 +157,7 @@
   },
   {
    "role_family": "Other",
-   "n": "1353",
+   "n": "1351",
    "mid": 207000.0
   },
   {
@@ -159,13 +167,13 @@
   },
   {
    "role_family": "Platform, DevOps & SRE",
-   "n": "155",
+   "n": "158",
    "mid": 197500.0
   },
   {
    "role_family": "Other engineering",
-   "n": "989",
-   "mid": 181500.0
+   "n": "992",
+   "mid": 183264.0
   },
   {
    "role_family": "People, finance & legal",
@@ -174,7 +182,7 @@
   },
   {
    "role_family": "Sales",
-   "n": "2343",
+   "n": "2337",
    "mid": 170000.0
   },
   {
@@ -217,7 +225,7 @@
   {
    "role_family": "Analytics & BI",
    "seniority": "Senior",
-   "n": 20
+   "n": 19
   },
   {
    "role_family": "Analytics & BI",
@@ -307,7 +315,7 @@
   {
    "role_family": "Software engineering",
    "seniority": "Staff+",
-   "n": 657
+   "n": 656
   }
  ],
  "fresh": [
