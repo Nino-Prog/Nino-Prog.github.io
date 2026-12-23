@@ -1,5 +1,5 @@
 {
- "last": "2026-12-22",
+ "last": "2026-12-23",
  "days": [
   {
    "snapshot_date": "2026-12-03",
@@ -13,7 +13,7 @@
    "snapshot_date": "2026-12-04",
    "open": "14900",
    "new_": "314",
-   "closed": "256",
+   "closed": "255",
    "remote": "5166",
    "with_pay": "10650"
   },
@@ -45,7 +45,7 @@
    "snapshot_date": "2026-12-08",
    "open": "14764",
    "new_": "254",
-   "closed": "335",
+   "closed": "332",
    "remote": "5114",
    "with_pay": "10577"
   },
@@ -53,7 +53,7 @@
    "snapshot_date": "2026-12-09",
    "open": "14777",
    "new_": "322",
-   "closed": "297",
+   "closed": "296",
    "remote": "5105",
    "with_pay": "10627"
   },
@@ -61,7 +61,7 @@
    "snapshot_date": "2026-12-10",
    "open": "14827",
    "new_": "298",
-   "closed": "247",
+   "closed": "245",
    "remote": "5145",
    "with_pay": "10675"
   },
@@ -101,7 +101,7 @@
    "snapshot_date": "2026-12-15",
    "open": "14659",
    "new_": "245",
-   "closed": "366",
+   "closed": "365",
    "remote": "5077",
    "with_pay": "10550"
   },
@@ -109,7 +109,7 @@
    "snapshot_date": "2026-12-16",
    "open": "14633",
    "new_": "287",
-   "closed": "320",
+   "closed": "319",
    "remote": "5083",
    "with_pay": "10545"
   },
@@ -117,7 +117,7 @@
    "snapshot_date": "2026-12-17",
    "open": "14602",
    "new_": "278",
-   "closed": "309",
+   "closed": "306",
    "remote": "5044",
    "with_pay": "10545"
   },
@@ -157,181 +157,189 @@
    "snapshot_date": "2026-12-22",
    "open": "14237",
    "new_": "245",
-   "closed": "422",
+   "closed": "406",
    "remote": "4809",
    "with_pay": "10246"
+  },
+  {
+   "snapshot_date": "2026-12-23",
+   "open": "14155",
+   "new_": "256",
+   "closed": "366",
+   "remote": "4747",
+   "with_pay": "10143"
   }
  ],
  "fam": [
   {
    "role_family": "Sales",
-   "open_postings": 3274,
-   "open_remote": 1259,
-   "new_postings": 66,
-   "closed_postings": 114
+   "open_postings": 3227,
+   "open_remote": 1230,
+   "new_postings": 67,
+   "closed_postings": 120
   },
   {
    "role_family": "Other",
-   "open_postings": 2216,
-   "open_remote": 599,
-   "new_postings": 42,
-   "closed_postings": 76
+   "open_postings": 2221,
+   "open_remote": 603,
+   "new_postings": 51,
+   "closed_postings": 50
   },
   {
    "role_family": "Software engineering",
-   "open_postings": 2060,
-   "open_remote": 717,
-   "new_postings": 14,
+   "open_postings": 2038,
+   "open_remote": 713,
+   "new_postings": 13,
    "closed_postings": 35
   },
   {
    "role_family": "Operations & strategy",
-   "open_postings": 1201,
+   "open_postings": 1212,
    "open_remote": 263,
-   "new_postings": 28,
-   "closed_postings": 25
+   "new_postings": 27,
+   "closed_postings": 20
   },
   {
    "role_family": "Other engineering",
-   "open_postings": 1117,
-   "open_remote": 312,
-   "new_postings": 13,
-   "closed_postings": 37
+   "open_postings": 1119,
+   "open_remote": 309,
+   "new_postings": 23,
+   "closed_postings": 21
   },
   {
    "role_family": "People, finance & legal",
-   "open_postings": 908,
-   "open_remote": 294,
-   "new_postings": 16,
-   "closed_postings": 44
+   "open_postings": 905,
+   "open_remote": 284,
+   "new_postings": 18,
+   "closed_postings": 24
   },
   {
    "role_family": "Product & design",
-   "open_postings": 790,
-   "open_remote": 290,
-   "new_postings": 16,
-   "closed_postings": 28
+   "open_postings": 776,
+   "open_remote": 287,
+   "new_postings": 5,
+   "closed_postings": 20
   },
   {
    "role_family": "Data science & ML",
-   "open_postings": 643,
-   "open_remote": 261,
-   "new_postings": 11,
-   "closed_postings": 6
+   "open_postings": 638,
+   "open_remote": 259,
+   "new_postings": 1,
+   "closed_postings": 7
   },
   {
    "role_family": "Marketing",
-   "open_postings": 609,
-   "open_remote": 246,
-   "new_postings": 15,
-   "closed_postings": 15
+   "open_postings": 614,
+   "open_remote": 242,
+   "new_postings": 28,
+   "closed_postings": 22
   },
   {
    "role_family": "Customer",
-   "open_postings": 505,
+   "open_postings": 511,
    "open_remote": 187,
-   "new_postings": 10,
-   "closed_postings": 13
+   "new_postings": 15,
+   "closed_postings": 14
   },
   {
    "role_family": "Security",
-   "open_postings": 496,
-   "open_remote": 222,
-   "new_postings": 4,
-   "closed_postings": 10
+   "open_postings": 489,
+   "open_remote": 218,
+   "new_postings": 5,
+   "closed_postings": 12
   },
   {
    "role_family": "Platform, DevOps & SRE",
-   "open_postings": 195,
-   "open_remote": 77,
-   "new_postings": 3,
-   "closed_postings": 4
+   "open_postings": 188,
+   "open_remote": 71,
+   "new_postings": 1,
+   "closed_postings": 8
   },
   {
    "role_family": "Data engineering",
-   "open_postings": 140,
-   "open_remote": 61,
-   "new_postings": 3,
-   "closed_postings": 10
+   "open_postings": 134,
+   "open_remote": 58,
+   "new_postings": 2,
+   "closed_postings": 11
   },
   {
    "role_family": "Analytics & BI",
    "open_postings": 83,
-   "open_remote": 21,
-   "new_postings": 4,
-   "closed_postings": 5
+   "open_remote": 23,
+   "new_postings": 0,
+   "closed_postings": 2
   }
  ],
  "pay": [
   {
    "role_family": "Data science & ML",
-   "n": "534",
-   "mid": 265000.0
+   "n": "528",
+   "mid": 264800.0
   },
   {
    "role_family": "Software engineering",
-   "n": "1639",
-   "mid": 230000.0
+   "n": "1618",
+   "mid": 233500.0
   },
   {
    "role_family": "Security",
-   "n": "410",
-   "mid": 230000.0
+   "n": "402",
+   "mid": 228620.0
   },
   {
    "role_family": "Product & design",
-   "n": "586",
-   "mid": 225792.0
+   "n": "572",
+   "mid": 226800.0
   },
   {
    "role_family": "Other",
-   "n": "1322",
-   "mid": 217980.0
+   "n": "1321",
+   "mid": 217000.0
   },
   {
    "role_family": "Analytics & BI",
-   "n": "52",
-   "mid": 215000.0
+   "n": "54",
+   "mid": 211525.0
   },
   {
    "role_family": "Data engineering",
-   "n": "114",
-   "mid": 204750.0
+   "n": "109",
+   "mid": 204500.0
   },
   {
    "role_family": "Platform, DevOps & SRE",
-   "n": "159",
-   "mid": 199500.0
+   "n": "154",
+   "mid": 197000.0
   },
   {
    "role_family": "Other engineering",
-   "n": "906",
-   "mid": 189000.0
+   "n": "907",
+   "mid": 186500.0
   },
   {
    "role_family": "People, finance & legal",
-   "n": "659",
+   "n": "650",
    "mid": 182330.0
   },
   {
    "role_family": "Sales",
-   "n": "2342",
-   "mid": 170000.0
+   "n": "2284",
+   "mid": 168400.0
   },
   {
    "role_family": "Marketing",
-   "n": "492",
-   "mid": 169250.0
+   "n": "498",
+   "mid": 163152.0
   },
   {
    "role_family": "Operations & strategy",
-   "n": "665",
-   "mid": 155715.0
+   "n": "673",
+   "mid": 151100.0
   },
   {
    "role_family": "Customer",
-   "n": "342",
-   "mid": 141750.0
+   "n": "348",
+   "mid": 144750.0
   }
  ],
  "sen": [
@@ -343,12 +351,12 @@
   {
    "role_family": "Analytics & BI",
    "seniority": "Lead & management",
-   "n": 43
+   "n": 45
   },
   {
    "role_family": "Data engineering",
    "seniority": "Lead & management",
-   "n": 26
+   "n": 23
   },
   {
    "role_family": "Software engineering",
@@ -363,12 +371,12 @@
   {
    "role_family": "Data science & ML",
    "seniority": "Senior",
-   "n": 160
+   "n": 157
   },
   {
    "role_family": "Data science & ML",
    "seniority": "Mid / unspecified",
-   "n": 222
+   "n": 220
   },
   {
    "role_family": "Data science & ML",
@@ -378,7 +386,7 @@
   {
    "role_family": "Data engineering",
    "seniority": "Mid / unspecified",
-   "n": 33
+   "n": 34
   },
   {
    "role_family": "Data engineering",
@@ -393,22 +401,22 @@
   {
    "role_family": "Data science & ML",
    "seniority": "Staff+",
-   "n": 185
+   "n": 187
   },
   {
    "role_family": "Software engineering",
    "seniority": "Lead & management",
-   "n": 118
+   "n": 116
   },
   {
    "role_family": "Data engineering",
    "seniority": "Senior",
-   "n": 43
+   "n": 39
   },
   {
    "role_family": "Analytics & BI",
    "seniority": "Mid / unspecified",
-   "n": 14
+   "n": 13
   },
   {
    "role_family": "Software engineering",
@@ -418,7 +426,7 @@
   {
    "role_family": "Data science & ML",
    "seniority": "Lead & management",
-   "n": 43
+   "n": 41
   },
   {
    "role_family": "Data science & ML",
@@ -428,7 +436,7 @@
   {
    "role_family": "Analytics & BI",
    "seniority": "Senior",
-   "n": 15
+   "n": 14
   },
   {
    "role_family": "Data engineering",
@@ -438,20 +446,65 @@
   {
    "role_family": "Software engineering",
    "seniority": "Mid / unspecified",
-   "n": 646
+   "n": 640
   },
   {
    "role_family": "Software engineering",
    "seniority": "Staff+",
-   "n": 600
+   "n": 598
   },
   {
    "role_family": "Software engineering",
    "seniority": "Senior",
-   "n": 589
+   "n": 577
   }
  ],
  "fresh": [
+  {
+   "title": "Software Engineer, Membership Experience",
+   "company": "Chime Financial, Inc",
+   "location_text": "San Francisco, CA, USA",
+   "url": "https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002",
+   "first_seen": "2026-12-23",
+   "pay_min": "133000.0",
+   "pay_max": "184000.0"
+  },
+  {
+   "title": "Software Engineer (L3)",
+   "company": "Twilio",
+   "location_text": "Remote - US",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8476928",
+   "first_seen": "2026-12-23",
+   "pay_min": "144800.0",
+   "pay_max": "162900.0"
+  },
+  {
+   "title": "Analytics Engineer, Platforms Data Science",
+   "company": "Robinhood",
+   "location_text": "Menlo Park, CA",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582",
+   "first_seen": "2026-12-23",
+   "pay_min": "154000.0",
+   "pay_max": "181000.0"
+  },
+  {
+   "title": "Software Engineer, Privileged Access Management and Proxies",
+   "company": "Tailscale",
+   "location_text": "Remote (United States)",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766344005",
+   "first_seen": "2026-12-23",
+   "pay_min": "163000.0",
+   "pay_max": "226000.0"
+  },
+  {
+   "title": "Software Engineer, Backend",
+   "company": "Tailscale",
+   "location_text": "Remote (United States)",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766389005",
+   "first_seen": "2026-12-23",
+   "pay_min": "163000.0",
+   "pay_max": "226000.0"
+  },
   {
    "title": "Product Counsel, Spend Software",
    "company": "Brex",
@@ -541,52 +594,7 @@
    "first_seen": "2026-12-19",
    "pay_min": "180000.0",
    "pay_max": "270000.0"
-  },
-  {
-   "title": "Software Engineer, Cloud Infrastructure \u2014 Platform Foundations",
-   "company": "Block",
-   "location_text": "Bay Area, CA, United States of America",
-   "url": "http://block.xyz/careers/jobs/5514415008?gh_jid=5514415008",
-   "first_seen": "2026-12-19",
-   "pay_min": "180000.0",
-   "pay_max": "270000.0"
-  },
-  {
-   "title": "Software Engineer, Data Platform",
-   "company": "benchling",
-   "location_text": "San Francisco, CA",
-   "url": "https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005",
-   "first_seen": "2026-12-19",
-   "pay_min": "136000",
-   "pay_max": "166000"
-  },
-  {
-   "title": "Software Engineer (L2) Supernetwork",
-   "company": "Twilio",
-   "location_text": "Remote - Estonia",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8494651",
-   "first_seen": "2026-12-19",
-   "pay_min": null,
-   "pay_max": null
-  },
-  {
-   "title": "Software Engineer",
-   "company": "resend",
-   "location_text": "Americas",
-   "url": "https://jobs.ashbyhq.com/resend/2e0dc09e-72be-4f3f-add3-769a43537ab8",
-   "first_seen": "2026-12-19",
-   "pay_min": null,
-   "pay_max": null
-  },
-  {
-   "title": "Software Engineer, Continuous Integration",
-   "company": "Roblox",
-   "location_text": "San Mateo, CA, United States",
-   "url": "https://careers.roblox.com/jobs/8448356?gh_jid=8448356",
-   "first_seen": "2026-12-19",
-   "pay_min": "153120.0",
-   "pay_max": "200690.0"
   }
  ],
- "companies": 243
+ "companies": 240
 }
