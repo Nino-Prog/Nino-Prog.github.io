@@ -4,1501 +4,1471 @@
    "f": "All tech roles",
    "s": "Python",
    "c": "Language",
-   "n": 4679,
-   "n_any": 2084,
-   "n_required": 1912,
-   "a": 0.4454,
-   "r": 0.4086
+   "n": 4548,
+   "n_any": 2021,
+   "n_required": 1873,
+   "a": 0.4444,
+   "r": 0.4118
   },
   {
    "f": "All tech roles",
    "s": "Machine learning",
    "c": "AI/ML",
-   "n": 4679,
-   "n_any": 1469,
-   "n_required": 1287,
-   "a": 0.314,
-   "r": 0.2751
+   "n": 4548,
+   "n_any": 1433,
+   "n_required": 1261,
+   "a": 0.3151,
+   "r": 0.2773
   },
   {
    "f": "All tech roles",
    "s": "LLMs / GenAI",
    "c": "AI/ML",
-   "n": 4679,
-   "n_any": 1448,
-   "n_required": 1270,
-   "a": 0.3095,
-   "r": 0.2714
+   "n": 4548,
+   "n_any": 1399,
+   "n_required": 1232,
+   "a": 0.3076,
+   "r": 0.2709
   },
   {
    "f": "All tech roles",
    "s": "Observability",
    "c": "DevOps",
-   "n": 4679,
-   "n_any": 1191,
-   "n_required": 811,
-   "a": 0.2545,
-   "r": 0.1733
+   "n": 4548,
+   "n_any": 1159,
+   "n_required": 791,
+   "a": 0.2548,
+   "r": 0.1739
   },
   {
    "f": "All tech roles",
    "s": "AWS",
    "c": "Cloud",
-   "n": 4679,
-   "n_any": 1108,
-   "n_required": 996,
-   "a": 0.2368,
-   "r": 0.2129
+   "n": 4548,
+   "n_any": 1038,
+   "n_required": 942,
+   "a": 0.2282,
+   "r": 0.2071
   },
   {
    "f": "All tech roles",
    "s": "Distributed systems",
    "c": "Backend",
-   "n": 4679,
-   "n_any": 1075,
-   "n_required": 949,
-   "a": 0.2297,
-   "r": 0.2028
+   "n": 4548,
+   "n_any": 1010,
+   "n_required": 899,
+   "a": 0.2221,
+   "r": 0.1977
   },
   {
    "f": "All tech roles",
    "s": "Kubernetes",
    "c": "DevOps",
-   "n": 4679,
-   "n_any": 979,
-   "n_required": 908,
-   "a": 0.2092,
-   "r": 0.1941
+   "n": 4548,
+   "n_any": 949,
+   "n_required": 883,
+   "a": 0.2087,
+   "r": 0.1942
   },
   {
    "f": "All tech roles",
    "s": "Go",
    "c": "Language",
-   "n": 4679,
-   "n_any": 845,
-   "n_required": 756,
-   "a": 0.1806,
-   "r": 0.1616
+   "n": 4548,
+   "n_any": 800,
+   "n_required": 722,
+   "a": 0.1759,
+   "r": 0.1588
   },
   {
    "f": "All tech roles",
    "s": "TypeScript",
    "c": "Language",
-   "n": 4679,
-   "n_any": 755,
-   "n_required": 674,
-   "a": 0.1614,
+   "n": 4548,
+   "n_any": 728,
+   "n_required": 655,
+   "a": 0.1601,
    "r": 0.144
-  },
-  {
-   "f": "All tech roles",
-   "s": "Java",
-   "c": "Language",
-   "n": 4679,
-   "n_any": 753,
-   "n_required": 690,
-   "a": 0.1609,
-   "r": 0.1475
-  },
-  {
-   "f": "All tech roles",
-   "s": "SQL",
-   "c": "Language",
-   "n": 4679,
-   "n_any": 737,
-   "n_required": 681,
-   "a": 0.1575,
-   "r": 0.1455
   },
   {
    "f": "All tech roles",
    "s": "CI/CD",
    "c": "DevOps",
-   "n": 4679,
-   "n_any": 735,
-   "n_required": 600,
-   "a": 0.1571,
-   "r": 0.1282
+   "n": 4548,
+   "n_any": 711,
+   "n_required": 582,
+   "a": 0.1563,
+   "r": 0.128
+  },
+  {
+   "f": "All tech roles",
+   "s": "SQL",
+   "c": "Language",
+   "n": 4548,
+   "n_any": 702,
+   "n_required": 656,
+   "a": 0.1544,
+   "r": 0.1442
+  },
+  {
+   "f": "All tech roles",
+   "s": "Java",
+   "c": "Language",
+   "n": 4548,
+   "n_any": 700,
+   "n_required": 662,
+   "a": 0.1539,
+   "r": 0.1456
   },
   {
    "f": "All tech roles",
    "s": "C++",
    "c": "Language",
-   "n": 4679,
-   "n_any": 652,
-   "n_required": 611,
-   "a": 0.1393,
-   "r": 0.1306
+   "n": 4548,
+   "n_any": 614,
+   "n_required": 591,
+   "a": 0.135,
+   "r": 0.1299
   },
   {
    "f": "All tech roles",
    "s": "GCP",
    "c": "Cloud",
-   "n": 4679,
-   "n_any": 614,
-   "n_required": 558,
-   "a": 0.1312,
-   "r": 0.1193
+   "n": 4548,
+   "n_any": 572,
+   "n_required": 526,
+   "a": 0.1258,
+   "r": 0.1157
   },
   {
    "f": "All tech roles",
    "s": "JavaScript",
    "c": "Language",
-   "n": 4679,
-   "n_any": 580,
-   "n_required": 539,
-   "a": 0.124,
-   "r": 0.1152
-  },
-  {
-   "f": "All tech roles",
-   "s": "Docker",
-   "c": "DevOps",
-   "n": 4679,
+   "n": 4548,
    "n_any": 564,
-   "n_required": 514,
-   "a": 0.1205,
-   "r": 0.1099
+   "n_required": 530,
+   "a": 0.124,
+   "r": 0.1165
   },
   {
    "f": "All tech roles",
    "s": "React",
    "c": "Frontend",
-   "n": 4679,
-   "n_any": 559,
-   "n_required": 506,
-   "a": 0.1195,
-   "r": 0.1081
+   "n": 4548,
+   "n_any": 548,
+   "n_required": 499,
+   "a": 0.1205,
+   "r": 0.1097
   },
   {
    "f": "All tech roles",
-   "s": "A/B testing",
-   "c": "Analytics",
-   "n": 4679,
-   "n_any": 541,
-   "n_required": 327,
-   "a": 0.1156,
-   "r": 0.0699
-  },
-  {
-   "f": "All tech roles",
-   "s": "ETL/ELT",
-   "c": "Data practice",
-   "n": 4679,
-   "n_any": 518,
-   "n_required": 364,
-   "a": 0.1107,
-   "r": 0.0778
-  },
-  {
-   "f": "All tech roles",
-   "s": "Azure",
-   "c": "Cloud",
-   "n": 4679,
-   "n_any": 515,
-   "n_required": 476,
-   "a": 0.1101,
-   "r": 0.1017
+   "s": "Docker",
+   "c": "DevOps",
+   "n": 4548,
+   "n_any": 539,
+   "n_required": 497,
+   "a": 0.1185,
+   "r": 0.1093
   },
   {
    "f": "All tech roles",
    "s": "Terraform",
    "c": "DevOps",
-   "n": 4679,
-   "n_any": 515,
-   "n_required": 470,
-   "a": 0.1101,
-   "r": 0.1004
+   "n": 4548,
+   "n_any": 519,
+   "n_required": 474,
+   "a": 0.1141,
+   "r": 0.1042
+  },
+  {
+   "f": "All tech roles",
+   "s": "A/B testing",
+   "c": "Analytics",
+   "n": 4548,
+   "n_any": 518,
+   "n_required": 308,
+   "a": 0.1139,
+   "r": 0.0677
+  },
+  {
+   "f": "All tech roles",
+   "s": "ETL/ELT",
+   "c": "Data practice",
+   "n": 4548,
+   "n_any": 505,
+   "n_required": 356,
+   "a": 0.111,
+   "r": 0.0783
   },
   {
    "f": "Analytics & BI",
    "s": "SQL",
    "c": "Language",
-   "n": 80,
-   "n_any": 61,
-   "n_required": 57,
-   "a": 0.7625,
-   "r": 0.7125
+   "n": 84,
+   "n_any": 63,
+   "n_required": 59,
+   "a": 0.75,
+   "r": 0.7024
   },
   {
    "f": "Analytics & BI",
    "s": "Python",
    "c": "Language",
-   "n": 80,
-   "n_any": 34,
-   "n_required": 33,
-   "a": 0.425,
-   "r": 0.4125
+   "n": 84,
+   "n_any": 35,
+   "n_required": 34,
+   "a": 0.4167,
+   "r": 0.4048
   },
   {
    "f": "Analytics & BI",
    "s": "Statistics",
    "c": "Analytics",
-   "n": 80,
+   "n": 84,
    "n_any": 28,
    "n_required": 25,
-   "a": 0.35,
-   "r": 0.3125
+   "a": 0.3333,
+   "r": 0.2976
   },
   {
    "f": "Analytics & BI",
    "s": "LLMs / GenAI",
    "c": "AI/ML",
-   "n": 80,
+   "n": 84,
    "n_any": 27,
    "n_required": 25,
-   "a": 0.3375,
-   "r": 0.3125
+   "a": 0.3214,
+   "r": 0.2976
   },
   {
    "f": "Analytics & BI",
    "s": "Data quality",
    "c": "Data practice",
-   "n": 80,
-   "n_any": 22,
-   "n_required": 12,
-   "a": 0.275,
-   "r": 0.15
+   "n": 84,
+   "n_any": 23,
+   "n_required": 13,
+   "a": 0.2738,
+   "r": 0.1548
   },
   {
    "f": "Analytics & BI",
    "s": "Snowflake",
    "c": "Warehouse",
-   "n": 80,
+   "n": 84,
    "n_any": 22,
    "n_required": 21,
-   "a": 0.275,
-   "r": 0.2625
+   "a": 0.2619,
+   "r": 0.25
+  },
+  {
+   "f": "Analytics & BI",
+   "s": "Data modeling",
+   "c": "Data practice",
+   "n": 84,
+   "n_any": 21,
+   "n_required": 14,
+   "a": 0.25,
+   "r": 0.1667
   },
   {
    "f": "Analytics & BI",
    "s": "Looker",
    "c": "BI",
-   "n": 80,
+   "n": 84,
    "n_any": 20,
    "n_required": 19,
-   "a": 0.25,
-   "r": 0.2375
+   "a": 0.2381,
+   "r": 0.2262
   },
   {
    "f": "Analytics & BI",
    "s": "dbt",
    "c": "Transformation",
-   "n": 80,
+   "n": 84,
    "n_any": 20,
    "n_required": 19,
-   "a": 0.25,
-   "r": 0.2375
-  },
-  {
-   "f": "Analytics & BI",
-   "s": "Machine learning",
-   "c": "AI/ML",
-   "n": 80,
-   "n_any": 19,
-   "n_required": 8,
-   "a": 0.2375,
-   "r": 0.1
-  },
-  {
-   "f": "Analytics & BI",
-   "s": "Data modeling",
-   "c": "Data practice",
-   "n": 80,
-   "n_any": 19,
-   "n_required": 13,
-   "a": 0.2375,
-   "r": 0.1625
+   "a": 0.2381,
+   "r": 0.2262
   },
   {
    "f": "Analytics & BI",
    "s": "Tableau",
    "c": "BI",
-   "n": 80,
-   "n_any": 18,
-   "n_required": 16,
-   "a": 0.225,
-   "r": 0.2
+   "n": 84,
+   "n_any": 19,
+   "n_required": 17,
+   "a": 0.2262,
+   "r": 0.2024
+  },
+  {
+   "f": "Analytics & BI",
+   "s": "Machine learning",
+   "c": "AI/ML",
+   "n": 84,
+   "n_any": 19,
+   "n_required": 8,
+   "a": 0.2262,
+   "r": 0.0952
   },
   {
    "f": "Analytics & BI",
    "s": "ETL/ELT",
    "c": "Data practice",
-   "n": 80,
+   "n": 84,
    "n_any": 18,
    "n_required": 14,
-   "a": 0.225,
-   "r": 0.175
+   "a": 0.2143,
+   "r": 0.1667
   },
   {
    "f": "Analytics & BI",
    "s": "Excel",
    "c": "Analytics",
-   "n": 80,
+   "n": 84,
    "n_any": 17,
    "n_required": 15,
-   "a": 0.2125,
-   "r": 0.1875
+   "a": 0.2024,
+   "r": 0.1786
   },
   {
    "f": "Analytics & BI",
    "s": "Salesforce",
    "c": "Business tools",
-   "n": 80,
-   "n_any": 15,
-   "n_required": 14,
-   "a": 0.1875,
-   "r": 0.175
-  },
-  {
-   "f": "Analytics & BI",
-   "s": "A/B testing",
-   "c": "Analytics",
-   "n": 80,
-   "n_any": 14,
-   "n_required": 11,
-   "a": 0.175,
-   "r": 0.1375
+   "n": 84,
+   "n_any": 16,
+   "n_required": 15,
+   "a": 0.1905,
+   "r": 0.1786
   },
   {
    "f": "Analytics & BI",
    "s": "Data governance",
    "c": "Data practice",
-   "n": 80,
+   "n": 84,
    "n_any": 14,
    "n_required": 6,
-   "a": 0.175,
-   "r": 0.075
+   "a": 0.1667,
+   "r": 0.0714
   },
   {
    "f": "Analytics & BI",
-   "s": "R",
-   "c": "Language",
-   "n": 80,
-   "n_any": 9,
-   "n_required": 7,
-   "a": 0.1125,
-   "r": 0.0875
+   "s": "A/B testing",
+   "c": "Analytics",
+   "n": 84,
+   "n_any": 14,
+   "n_required": 11,
+   "a": 0.1667,
+   "r": 0.131
   },
   {
    "f": "Analytics & BI",
    "s": "Git",
    "c": "DevOps",
-   "n": 80,
-   "n_any": 8,
-   "n_required": 8,
-   "a": 0.1,
-   "r": 0.1
+   "n": 84,
+   "n_any": 9,
+   "n_required": 9,
+   "a": 0.1071,
+   "r": 0.1071
+  },
+  {
+   "f": "Analytics & BI",
+   "s": "R",
+   "c": "Language",
+   "n": 84,
+   "n_any": 9,
+   "n_required": 7,
+   "a": 0.1071,
+   "r": 0.0833
   },
   {
    "f": "Analytics & BI",
    "s": "Spark",
    "c": "Data processing",
-   "n": 80,
+   "n": 84,
    "n_any": 7,
    "n_required": 7,
-   "a": 0.0875,
-   "r": 0.0875
-  },
-  {
-   "f": "Analytics & BI",
-   "s": "AWS",
-   "c": "Cloud",
-   "n": 80,
-   "n_any": 6,
-   "n_required": 4,
-   "a": 0.075,
-   "r": 0.05
-  },
-  {
-   "f": "Analytics & BI",
-   "s": "Databricks",
-   "c": "Warehouse",
-   "n": 80,
-   "n_any": 6,
-   "n_required": 5,
-   "a": 0.075,
-   "r": 0.0625
-  },
-  {
-   "f": "Analytics & BI",
-   "s": "Delta Lake / Iceberg",
-   "c": "Lakehouse",
-   "n": 80,
-   "n_any": 6,
-   "n_required": 5,
-   "a": 0.075,
-   "r": 0.0625
-  },
-  {
-   "f": "Analytics & BI",
-   "s": "BigQuery",
-   "c": "Warehouse",
-   "n": 80,
-   "n_any": 6,
-   "n_required": 6,
-   "a": 0.075,
-   "r": 0.075
-  },
-  {
-   "f": "Analytics & BI",
-   "s": "Azure",
-   "c": "Cloud",
-   "n": 80,
-   "n_any": 6,
-   "n_required": 5,
-   "a": 0.075,
-   "r": 0.0625
-  },
-  {
-   "f": "Analytics & BI",
-   "s": "Airflow",
-   "c": "Orchestration",
-   "n": 80,
-   "n_any": 6,
-   "n_required": 6,
-   "a": 0.075,
-   "r": 0.075
+   "a": 0.0833,
+   "r": 0.0833
   },
   {
    "f": "Analytics & BI",
    "s": "GCP",
    "c": "Cloud",
-   "n": 80,
+   "n": 84,
    "n_any": 6,
    "n_required": 5,
-   "a": 0.075,
-   "r": 0.0625
+   "a": 0.0714,
+   "r": 0.0595
+  },
+  {
+   "f": "Analytics & BI",
+   "s": "AWS",
+   "c": "Cloud",
+   "n": 84,
+   "n_any": 6,
+   "n_required": 4,
+   "a": 0.0714,
+   "r": 0.0476
+  },
+  {
+   "f": "Analytics & BI",
+   "s": "Databricks",
+   "c": "Warehouse",
+   "n": 84,
+   "n_any": 6,
+   "n_required": 5,
+   "a": 0.0714,
+   "r": 0.0595
+  },
+  {
+   "f": "Analytics & BI",
+   "s": "Delta Lake / Iceberg",
+   "c": "Lakehouse",
+   "n": 84,
+   "n_any": 6,
+   "n_required": 5,
+   "a": 0.0714,
+   "r": 0.0595
+  },
+  {
+   "f": "Analytics & BI",
+   "s": "BigQuery",
+   "c": "Warehouse",
+   "n": 84,
+   "n_any": 6,
+   "n_required": 6,
+   "a": 0.0714,
+   "r": 0.0714
+  },
+  {
+   "f": "Analytics & BI",
+   "s": "Azure",
+   "c": "Cloud",
+   "n": 84,
+   "n_any": 6,
+   "n_required": 5,
+   "a": 0.0714,
+   "r": 0.0595
+  },
+  {
+   "f": "Analytics & BI",
+   "s": "Airflow",
+   "c": "Orchestration",
+   "n": 84,
+   "n_any": 6,
+   "n_required": 6,
+   "a": 0.0714,
+   "r": 0.0714
   },
   {
    "f": "Analytics & BI",
    "s": "Observability",
    "c": "DevOps",
-   "n": 80,
+   "n": 84,
    "n_any": 6,
    "n_required": 5,
-   "a": 0.075,
-   "r": 0.0625
+   "a": 0.0714,
+   "r": 0.0595
   },
   {
    "f": "Data engineering",
    "s": "Python",
    "c": "Language",
-   "n": 126,
-   "n_any": 80,
-   "n_required": 73,
-   "a": 0.6349,
-   "r": 0.5794
+   "n": 123,
+   "n_any": 78,
+   "n_required": 71,
+   "a": 0.6341,
+   "r": 0.5772
   },
   {
    "f": "Data engineering",
    "s": "SQL",
    "c": "Language",
-   "n": 126,
-   "n_any": 73,
-   "n_required": 67,
-   "a": 0.5794,
-   "r": 0.5317
+   "n": 123,
+   "n_any": 71,
+   "n_required": 65,
+   "a": 0.5772,
+   "r": 0.5285
   },
   {
    "f": "Data engineering",
    "s": "Data modeling",
    "c": "Data practice",
-   "n": 126,
-   "n_any": 68,
-   "n_required": 52,
-   "a": 0.5397,
-   "r": 0.4127
+   "n": 123,
+   "n_any": 64,
+   "n_required": 50,
+   "a": 0.5203,
+   "r": 0.4065
   },
   {
    "f": "Data engineering",
    "s": "ETL/ELT",
    "c": "Data practice",
-   "n": 126,
-   "n_any": 61,
-   "n_required": 47,
-   "a": 0.4841,
-   "r": 0.373
+   "n": 123,
+   "n_any": 59,
+   "n_required": 45,
+   "a": 0.4797,
+   "r": 0.3659
   },
   {
    "f": "Data engineering",
    "s": "Data quality",
    "c": "Data practice",
-   "n": 126,
-   "n_any": 60,
-   "n_required": 37,
-   "a": 0.4762,
-   "r": 0.2937
+   "n": 123,
+   "n_any": 56,
+   "n_required": 36,
+   "a": 0.4553,
+   "r": 0.2927
   },
   {
    "f": "Data engineering",
    "s": "Machine learning",
    "c": "AI/ML",
-   "n": 126,
-   "n_any": 57,
-   "n_required": 38,
-   "a": 0.4524,
-   "r": 0.3016
+   "n": 123,
+   "n_any": 55,
+   "n_required": 37,
+   "a": 0.4472,
+   "r": 0.3008
+  },
+  {
+   "f": "Data engineering",
+   "s": "Spark",
+   "c": "Data processing",
+   "n": 123,
+   "n_any": 53,
+   "n_required": 46,
+   "a": 0.4309,
+   "r": 0.374
   },
   {
    "f": "Data engineering",
    "s": "dbt",
    "c": "Transformation",
-   "n": 126,
-   "n_any": 56,
-   "n_required": 54,
-   "a": 0.4444,
-   "r": 0.4286
+   "n": 123,
+   "n_any": 52,
+   "n_required": 51,
+   "a": 0.4228,
+   "r": 0.4146
   },
   {
    "f": "Data engineering",
    "s": "Snowflake",
    "c": "Warehouse",
-   "n": 126,
-   "n_any": 56,
-   "n_required": 51,
-   "a": 0.4444,
-   "r": 0.4048
+   "n": 123,
+   "n_any": 52,
+   "n_required": 48,
+   "a": 0.4228,
+   "r": 0.3902
   },
   {
    "f": "Data engineering",
    "s": "Airflow",
    "c": "Orchestration",
-   "n": 126,
-   "n_any": 55,
-   "n_required": 51,
-   "a": 0.4365,
-   "r": 0.4048
+   "n": 123,
+   "n_any": 51,
+   "n_required": 47,
+   "a": 0.4146,
+   "r": 0.3821
   },
   {
    "f": "Data engineering",
-   "s": "Spark",
-   "c": "Data processing",
-   "n": 126,
-   "n_any": 55,
-   "n_required": 47,
-   "a": 0.4365,
-   "r": 0.373
+   "s": "Observability",
+   "c": "DevOps",
+   "n": 123,
+   "n_any": 39,
+   "n_required": 23,
+   "a": 0.3171,
+   "r": 0.187
   },
   {
    "f": "Data engineering",
    "s": "Data governance",
    "c": "Data practice",
-   "n": 126,
-   "n_any": 41,
-   "n_required": 33,
-   "a": 0.3254,
-   "r": 0.2619
-  },
-  {
-   "f": "Data engineering",
-   "s": "Observability",
-   "c": "DevOps",
-   "n": 126,
-   "n_any": 39,
-   "n_required": 23,
-   "a": 0.3095,
-   "r": 0.1825
+   "n": 123,
+   "n_any": 37,
+   "n_required": 30,
+   "a": 0.3008,
+   "r": 0.2439
   },
   {
    "f": "Data engineering",
    "s": "Streaming",
    "c": "Streaming",
-   "n": 126,
-   "n_any": 35,
-   "n_required": 25,
-   "a": 0.2778,
-   "r": 0.1984
+   "n": 123,
+   "n_any": 34,
+   "n_required": 24,
+   "a": 0.2764,
+   "r": 0.1951
   },
   {
    "f": "Data engineering",
    "s": "LLMs / GenAI",
    "c": "AI/ML",
-   "n": 126,
-   "n_any": 34,
-   "n_required": 32,
-   "a": 0.2698,
-   "r": 0.254
+   "n": 123,
+   "n_any": 33,
+   "n_required": 31,
+   "a": 0.2683,
+   "r": 0.252
   },
   {
    "f": "Data engineering",
    "s": "Kafka",
    "c": "Streaming",
-   "n": 126,
+   "n": 123,
    "n_any": 29,
-   "n_required": 24,
-   "a": 0.2302,
-   "r": 0.1905
-  },
-  {
-   "f": "Data engineering",
-   "s": "Databricks",
-   "c": "Warehouse",
-   "n": 126,
-   "n_any": 29,
-   "n_required": 28,
-   "a": 0.2302,
-   "r": 0.2222
+   "n_required": 25,
+   "a": 0.2358,
+   "r": 0.2033
   },
   {
    "f": "Data engineering",
    "s": "Java",
    "c": "Language",
-   "n": 126,
-   "n_any": 28,
-   "n_required": 24,
-   "a": 0.2222,
-   "r": 0.1905
+   "n": 123,
+   "n_any": 29,
+   "n_required": 25,
+   "a": 0.2358,
+   "r": 0.2033
   },
   {
    "f": "Data engineering",
    "s": "Distributed systems",
    "c": "Backend",
-   "n": 126,
-   "n_any": 27,
-   "n_required": 24,
-   "a": 0.2143,
-   "r": 0.1905
+   "n": 123,
+   "n_any": 28,
+   "n_required": 25,
+   "a": 0.2276,
+   "r": 0.2033
+  },
+  {
+   "f": "Data engineering",
+   "s": "Databricks",
+   "c": "Warehouse",
+   "n": 123,
+   "n_any": 28,
+   "n_required": 28,
+   "a": 0.2276,
+   "r": 0.2276
   },
   {
    "f": "Data engineering",
    "s": "AWS",
    "c": "Cloud",
-   "n": 126,
+   "n": 123,
    "n_any": 27,
    "n_required": 23,
-   "a": 0.2143,
-   "r": 0.1825
+   "a": 0.2195,
+   "r": 0.187
   },
   {
    "f": "Data engineering",
    "s": "CI/CD",
    "c": "DevOps",
-   "n": 126,
+   "n": 123,
    "n_any": 24,
    "n_required": 17,
-   "a": 0.1905,
-   "r": 0.1349
-  },
-  {
-   "f": "Data engineering",
-   "s": "Delta Lake / Iceberg",
-   "c": "Lakehouse",
-   "n": 126,
-   "n_any": 24,
-   "n_required": 22,
-   "a": 0.1905,
-   "r": 0.1746
+   "a": 0.1951,
+   "r": 0.1382
   },
   {
    "f": "Data science & ML",
    "s": "Machine learning",
    "c": "AI/ML",
-   "n": 629,
-   "n_any": 530,
-   "n_required": 498,
-   "a": 0.8426,
-   "r": 0.7917
+   "n": 620,
+   "n_any": 521,
+   "n_required": 492,
+   "a": 0.8403,
+   "r": 0.7935
   },
   {
    "f": "Data science & ML",
    "s": "Python",
    "c": "Language",
-   "n": 629,
-   "n_any": 433,
+   "n": 620,
+   "n_any": 430,
    "n_required": 404,
-   "a": 0.6884,
-   "r": 0.6423
+   "a": 0.6935,
+   "r": 0.6516
   },
   {
    "f": "Data science & ML",
    "s": "LLMs / GenAI",
    "c": "AI/ML",
-   "n": 629,
-   "n_any": 345,
-   "n_required": 296,
-   "a": 0.5485,
-   "r": 0.4706
+   "n": 620,
+   "n_any": 336,
+   "n_required": 291,
+   "a": 0.5419,
+   "r": 0.4694
   },
   {
    "f": "Data science & ML",
    "s": "Statistics",
    "c": "Analytics",
-   "n": 629,
-   "n_any": 227,
+   "n": 620,
+   "n_any": 226,
    "n_required": 209,
-   "a": 0.3609,
-   "r": 0.3323
+   "a": 0.3645,
+   "r": 0.3371
   },
   {
    "f": "Data science & ML",
    "s": "A/B testing",
    "c": "Analytics",
-   "n": 629,
-   "n_any": 213,
-   "n_required": 140,
-   "a": 0.3386,
-   "r": 0.2226
+   "n": 620,
+   "n_any": 212,
+   "n_required": 139,
+   "a": 0.3419,
+   "r": 0.2242
   },
   {
    "f": "Data science & ML",
    "s": "SQL",
    "c": "Language",
-   "n": 629,
-   "n_any": 198,
-   "n_required": 186,
-   "a": 0.3148,
-   "r": 0.2957
+   "n": 620,
+   "n_any": 196,
+   "n_required": 185,
+   "a": 0.3161,
+   "r": 0.2984
   },
   {
    "f": "Data science & ML",
    "s": "PyTorch",
    "c": "AI/ML",
-   "n": 629,
-   "n_any": 140,
+   "n": 620,
+   "n_any": 139,
    "n_required": 123,
-   "a": 0.2226,
-   "r": 0.1955
+   "a": 0.2242,
+   "r": 0.1984
   },
   {
    "f": "Data science & ML",
    "s": "Spark",
    "c": "Data processing",
-   "n": 629,
+   "n": 620,
    "n_any": 124,
    "n_required": 94,
-   "a": 0.1971,
-   "r": 0.1494
+   "a": 0.2,
+   "r": 0.1516
   },
   {
    "f": "Data science & ML",
    "s": "ETL/ELT",
    "c": "Data practice",
-   "n": 629,
-   "n_any": 113,
+   "n": 620,
+   "n_any": 112,
    "n_required": 83,
-   "a": 0.1797,
-   "r": 0.132
+   "a": 0.1806,
+   "r": 0.1339
   },
   {
    "f": "Data science & ML",
    "s": "Observability",
    "c": "DevOps",
-   "n": 629,
+   "n": 620,
    "n_any": 97,
    "n_required": 69,
-   "a": 0.1542,
-   "r": 0.1097
+   "a": 0.1565,
+   "r": 0.1113
   },
   {
    "f": "Data science & ML",
    "s": "RAG / vector search",
    "c": "AI/ML",
-   "n": 629,
-   "n_any": 89,
-   "n_required": 70,
-   "a": 0.1415,
+   "n": 620,
+   "n_any": 87,
+   "n_required": 69,
+   "a": 0.1403,
    "r": 0.1113
   },
   {
    "f": "Data science & ML",
    "s": "TensorFlow",
    "c": "AI/ML",
-   "n": 629,
-   "n_any": 86,
+   "n": 620,
+   "n_any": 85,
    "n_required": 76,
-   "a": 0.1367,
-   "r": 0.1208
+   "a": 0.1371,
+   "r": 0.1226
   },
   {
    "f": "Data science & ML",
    "s": "Distributed systems",
    "c": "Backend",
-   "n": 629,
-   "n_any": 79,
-   "n_required": 66,
-   "a": 0.1256,
-   "r": 0.1049
+   "n": 620,
+   "n_any": 76,
+   "n_required": 64,
+   "a": 0.1226,
+   "r": 0.1032
   },
   {
    "f": "Data science & ML",
    "s": "AWS",
    "c": "Cloud",
-   "n": 629,
-   "n_any": 70,
+   "n": 620,
+   "n_any": 69,
    "n_required": 65,
    "a": 0.1113,
-   "r": 0.1033
+   "r": 0.1048
   },
   {
    "f": "Data science & ML",
    "s": "C++",
    "c": "Language",
-   "n": 629,
+   "n": 620,
    "n_any": 67,
    "n_required": 67,
-   "a": 0.1065,
-   "r": 0.1065
+   "a": 0.1081,
+   "r": 0.1081
   },
   {
    "f": "Data science & ML",
    "s": "Kubernetes",
    "c": "DevOps",
-   "n": 629,
+   "n": 620,
    "n_any": 63,
    "n_required": 59,
-   "a": 0.1002,
-   "r": 0.0938
+   "a": 0.1016,
+   "r": 0.0952
   },
   {
    "f": "Data science & ML",
    "s": "MLOps",
    "c": "AI/ML",
-   "n": 629,
+   "n": 620,
    "n_any": 59,
    "n_required": 51,
-   "a": 0.0938,
-   "r": 0.0811
-  },
-  {
-   "f": "Data science & ML",
-   "s": "Snowflake",
-   "c": "Warehouse",
-   "n": 629,
-   "n_any": 52,
-   "n_required": 43,
-   "a": 0.0827,
-   "r": 0.0684
+   "a": 0.0952,
+   "r": 0.0823
   },
   {
    "f": "Data science & ML",
    "s": "Data quality",
    "c": "Data practice",
-   "n": 629,
-   "n_any": 47,
+   "n": 620,
+   "n_any": 48,
    "n_required": 24,
-   "a": 0.0747,
-   "r": 0.0382
+   "a": 0.0774,
+   "r": 0.0387
   },
   {
    "f": "Data science & ML",
    "s": "Airflow",
    "c": "Orchestration",
-   "n": 629,
+   "n": 620,
    "n_any": 46,
    "n_required": 43,
-   "a": 0.0731,
-   "r": 0.0684
+   "a": 0.0742,
+   "r": 0.0694
+  },
+  {
+   "f": "Data science & ML",
+   "s": "Databricks",
+   "c": "Warehouse",
+   "n": 620,
+   "n_any": 45,
+   "n_required": 43,
+   "a": 0.0726,
+   "r": 0.0694
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "AWS",
    "c": "Cloud",
-   "n": 190,
-   "n_any": 121,
-   "n_required": 110,
-   "a": 0.6368,
-   "r": 0.5789
+   "n": 187,
+   "n_any": 119,
+   "n_required": 109,
+   "a": 0.6364,
+   "r": 0.5829
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Terraform",
    "c": "DevOps",
-   "n": 190,
-   "n_any": 115,
-   "n_required": 107,
-   "a": 0.6053,
-   "r": 0.5632
+   "n": 187,
+   "n_any": 113,
+   "n_required": 105,
+   "a": 0.6043,
+   "r": 0.5615
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Observability",
    "c": "DevOps",
-   "n": 190,
-   "n_any": 115,
-   "n_required": 80,
-   "a": 0.6053,
-   "r": 0.4211
+   "n": 187,
+   "n_any": 113,
+   "n_required": 78,
+   "a": 0.6043,
+   "r": 0.4171
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Kubernetes",
    "c": "DevOps",
-   "n": 190,
-   "n_any": 114,
-   "n_required": 105,
-   "a": 0.6,
-   "r": 0.5526
+   "n": 187,
+   "n_any": 111,
+   "n_required": 102,
+   "a": 0.5936,
+   "r": 0.5455
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Python",
    "c": "Language",
-   "n": 190,
-   "n_any": 111,
-   "n_required": 102,
-   "a": 0.5842,
-   "r": 0.5368
-  },
-  {
-   "f": "Platform, DevOps & SRE",
-   "s": "Go",
-   "c": "Language",
-   "n": 190,
-   "n_any": 83,
-   "n_required": 74,
-   "a": 0.4368,
-   "r": 0.3895
+   "n": 187,
+   "n_any": 108,
+   "n_required": 99,
+   "a": 0.5775,
+   "r": 0.5294
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "CI/CD",
    "c": "DevOps",
-   "n": 190,
-   "n_any": 83,
+   "n": 187,
+   "n_any": 81,
    "n_required": 65,
-   "a": 0.4368,
-   "r": 0.3421
+   "a": 0.4332,
+   "r": 0.3476
+  },
+  {
+   "f": "Platform, DevOps & SRE",
+   "s": "Go",
+   "c": "Language",
+   "n": 187,
+   "n_any": 81,
+   "n_required": 72,
+   "a": 0.4332,
+   "r": 0.385
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "GCP",
    "c": "Cloud",
-   "n": 190,
-   "n_any": 62,
-   "n_required": 58,
-   "a": 0.3263,
-   "r": 0.3053
+   "n": 187,
+   "n_any": 61,
+   "n_required": 57,
+   "a": 0.3262,
+   "r": 0.3048
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Security (IAM/SOC2)",
    "c": "Security",
-   "n": 190,
-   "n_any": 62,
-   "n_required": 37,
-   "a": 0.3263,
-   "r": 0.1947
-  },
-  {
-   "f": "Platform, DevOps & SRE",
-   "s": "Docker",
-   "c": "DevOps",
-   "n": 190,
-   "n_any": 61,
-   "n_required": 56,
-   "a": 0.3211,
-   "r": 0.2947
+   "n": 187,
+   "n_any": 60,
+   "n_required": 35,
+   "a": 0.3209,
+   "r": 0.1872
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Linux",
    "c": "DevOps",
-   "n": 190,
+   "n": 187,
    "n_any": 60,
    "n_required": 53,
-   "a": 0.3158,
-   "r": 0.2789
+   "a": 0.3209,
+   "r": 0.2834
+  },
+  {
+   "f": "Platform, DevOps & SRE",
+   "s": "Docker",
+   "c": "DevOps",
+   "n": 187,
+   "n_any": 60,
+   "n_required": 56,
+   "a": 0.3209,
+   "r": 0.2995
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Azure",
    "c": "Cloud",
-   "n": 190,
+   "n": 187,
    "n_any": 57,
    "n_required": 53,
-   "a": 0.3,
-   "r": 0.2789
+   "a": 0.3048,
+   "r": 0.2834
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Distributed systems",
    "c": "Backend",
-   "n": 190,
+   "n": 187,
    "n_any": 54,
    "n_required": 50,
-   "a": 0.2842,
-   "r": 0.2632
+   "a": 0.2888,
+   "r": 0.2674
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Machine learning",
    "c": "AI/ML",
-   "n": 190,
+   "n": 187,
    "n_any": 45,
    "n_required": 43,
-   "a": 0.2368,
-   "r": 0.2263
+   "a": 0.2406,
+   "r": 0.2299
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "LLMs / GenAI",
    "c": "AI/ML",
-   "n": 190,
+   "n": 187,
    "n_any": 43,
    "n_required": 35,
-   "a": 0.2263,
-   "r": 0.1842
+   "a": 0.2299,
+   "r": 0.1872
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Git",
    "c": "DevOps",
-   "n": 190,
-   "n_any": 36,
-   "n_required": 32,
-   "a": 0.1895,
-   "r": 0.1684
+   "n": 187,
+   "n_any": 35,
+   "n_required": 31,
+   "a": 0.1872,
+   "r": 0.1658
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "PostgreSQL",
    "c": "Database",
-   "n": 190,
-   "n_any": 30,
-   "n_required": 24,
-   "a": 0.1579,
-   "r": 0.1263
+   "n": 187,
+   "n_any": 29,
+   "n_required": 23,
+   "a": 0.1551,
+   "r": 0.123
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Bash/Shell",
    "c": "Language",
-   "n": 190,
+   "n": 187,
    "n_any": 28,
    "n_required": 24,
-   "a": 0.1474,
-   "r": 0.1263
+   "a": 0.1497,
+   "r": 0.1283
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "TypeScript",
    "c": "Language",
-   "n": 190,
+   "n": 187,
    "n_any": 24,
    "n_required": 23,
-   "a": 0.1263,
-   "r": 0.1211
+   "a": 0.1283,
+   "r": 0.123
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Java",
    "c": "Language",
-   "n": 190,
+   "n": 187,
    "n_any": 23,
    "n_required": 21,
-   "a": 0.1211,
-   "r": 0.1105
+   "a": 0.123,
+   "r": 0.1123
   },
   {
    "f": "Security",
    "s": "Security (IAM/SOC2)",
    "c": "Security",
-   "n": 478,
+   "n": 470,
    "n_any": 234,
-   "n_required": 178,
-   "a": 0.4895,
-   "r": 0.3724
+   "n_required": 180,
+   "a": 0.4979,
+   "r": 0.383
   },
   {
    "f": "Security",
    "s": "Python",
    "c": "Language",
-   "n": 478,
-   "n_any": 213,
-   "n_required": 192,
-   "a": 0.4456,
-   "r": 0.4017
-  },
-  {
-   "f": "Security",
-   "s": "AWS",
-   "c": "Cloud",
-   "n": 478,
-   "n_any": 177,
-   "n_required": 163,
-   "a": 0.3703,
-   "r": 0.341
+   "n": 470,
+   "n_any": 206,
+   "n_required": 189,
+   "a": 0.4383,
+   "r": 0.4021
   },
   {
    "f": "Security",
    "s": "LLMs / GenAI",
    "c": "AI/ML",
-   "n": 478,
-   "n_any": 174,
-   "n_required": 153,
-   "a": 0.364,
-   "r": 0.3201
+   "n": 470,
+   "n_any": 170,
+   "n_required": 150,
+   "a": 0.3617,
+   "r": 0.3191
+  },
+  {
+   "f": "Security",
+   "s": "AWS",
+   "c": "Cloud",
+   "n": 470,
+   "n_any": 169,
+   "n_required": 157,
+   "a": 0.3596,
+   "r": 0.334
   },
   {
    "f": "Security",
    "s": "Kubernetes",
    "c": "DevOps",
-   "n": 478,
-   "n_any": 130,
-   "n_required": 125,
-   "a": 0.272,
-   "r": 0.2615
+   "n": 470,
+   "n_any": 129,
+   "n_required": 123,
+   "a": 0.2745,
+   "r": 0.2617
   },
   {
    "f": "Security",
    "s": "Go",
    "c": "Language",
-   "n": 478,
-   "n_any": 118,
-   "n_required": 103,
-   "a": 0.2469,
-   "r": 0.2155
+   "n": 470,
+   "n_any": 109,
+   "n_required": 97,
+   "a": 0.2319,
+   "r": 0.2064
   },
   {
    "f": "Security",
    "s": "Machine learning",
    "c": "AI/ML",
-   "n": 478,
-   "n_any": 109,
-   "n_required": 94,
-   "a": 0.228,
-   "r": 0.1967
+   "n": 470,
+   "n_any": 106,
+   "n_required": 92,
+   "a": 0.2255,
+   "r": 0.1957
   },
   {
    "f": "Security",
    "s": "CI/CD",
    "c": "DevOps",
-   "n": 478,
-   "n_any": 107,
-   "n_required": 90,
-   "a": 0.2238,
-   "r": 0.1883
+   "n": 470,
+   "n_any": 105,
+   "n_required": 88,
+   "a": 0.2234,
+   "r": 0.1872
   },
   {
    "f": "Security",
    "s": "GCP",
    "c": "Cloud",
-   "n": 478,
-   "n_any": 105,
-   "n_required": 91,
-   "a": 0.2197,
-   "r": 0.1904
+   "n": 470,
+   "n_any": 102,
+   "n_required": 90,
+   "a": 0.217,
+   "r": 0.1915
   },
   {
    "f": "Security",
    "s": "Terraform",
    "c": "DevOps",
-   "n": 478,
-   "n_any": 81,
-   "n_required": 71,
-   "a": 0.1695,
-   "r": 0.1485
+   "n": 470,
+   "n_any": 85,
+   "n_required": 74,
+   "a": 0.1809,
+   "r": 0.1574
   },
   {
    "f": "Security",
    "s": "Docker",
    "c": "DevOps",
-   "n": 478,
-   "n_any": 78,
+   "n": 470,
+   "n_any": 79,
    "n_required": 71,
-   "a": 0.1632,
-   "r": 0.1485
+   "a": 0.1681,
+   "r": 0.1511
   },
   {
    "f": "Security",
    "s": "Azure",
    "c": "Cloud",
-   "n": 478,
-   "n_any": 75,
-   "n_required": 66,
-   "a": 0.1569,
-   "r": 0.1381
+   "n": 470,
+   "n_any": 70,
+   "n_required": 63,
+   "a": 0.1489,
+   "r": 0.134
   },
   {
    "f": "Security",
    "s": "Git",
    "c": "DevOps",
-   "n": 478,
-   "n_any": 61,
-   "n_required": 51,
-   "a": 0.1276,
-   "r": 0.1067
+   "n": 470,
+   "n_any": 62,
+   "n_required": 52,
+   "a": 0.1319,
+   "r": 0.1106
   },
   {
    "f": "Security",
    "s": "Observability",
    "c": "DevOps",
-   "n": 478,
+   "n": 470,
    "n_any": 60,
    "n_required": 41,
-   "a": 0.1255,
-   "r": 0.0858
+   "a": 0.1277,
+   "r": 0.0872
   },
   {
    "f": "Security",
    "s": "C++",
    "c": "Language",
-   "n": 478,
-   "n_any": 57,
+   "n": 470,
+   "n_any": 54,
    "n_required": 52,
-   "a": 0.1192,
-   "r": 0.1088
+   "a": 0.1149,
+   "r": 0.1106
   },
   {
    "f": "Security",
    "s": "Linux",
    "c": "DevOps",
-   "n": 478,
-   "n_any": 52,
-   "n_required": 42,
-   "a": 0.1088,
-   "r": 0.0879
-  },
-  {
-   "f": "Security",
-   "s": "Java",
-   "c": "Language",
-   "n": 478,
+   "n": 470,
    "n_any": 50,
-   "n_required": 42,
-   "a": 0.1046,
-   "r": 0.0879
+   "n_required": 41,
+   "a": 0.1064,
+   "r": 0.0872
   },
   {
    "f": "Security",
    "s": "TypeScript",
    "c": "Language",
-   "n": 478,
-   "n_any": 49,
+   "n": 470,
+   "n_any": 48,
    "n_required": 41,
-   "a": 0.1025,
-   "r": 0.0858
+   "a": 0.1021,
+   "r": 0.0872
+  },
+  {
+   "f": "Security",
+   "s": "Java",
+   "c": "Language",
+   "n": 470,
+   "n_any": 45,
+   "n_required": 42,
+   "a": 0.0957,
+   "r": 0.0894
   },
   {
    "f": "Security",
    "s": "Distributed systems",
    "c": "Backend",
-   "n": 478,
+   "n": 470,
    "n_any": 44,
-   "n_required": 38,
-   "a": 0.0921,
-   "r": 0.0795
+   "n_required": 40,
+   "a": 0.0936,
+   "r": 0.0851
   },
   {
    "f": "Security",
-   "s": "SQL",
+   "s": "Rust",
    "c": "Language",
-   "n": 478,
-   "n_any": 43,
-   "n_required": 40,
-   "a": 0.09,
-   "r": 0.0837
+   "n": 470,
+   "n_any": 40,
+   "n_required": 37,
+   "a": 0.0851,
+   "r": 0.0787
   },
   {
    "f": "Software engineering",
    "s": "Python",
    "c": "Language",
-   "n": 2041,
-   "n_any": 812,
-   "n_required": 737,
-   "a": 0.3978,
-   "r": 0.3611
+   "n": 1953,
+   "n_any": 772,
+   "n_required": 711,
+   "a": 0.3953,
+   "r": 0.3641
   },
   {
    "f": "Software engineering",
    "s": "Distributed systems",
    "c": "Backend",
-   "n": 2041,
-   "n_any": 726,
-   "n_required": 638,
-   "a": 0.3557,
-   "r": 0.3126
+   "n": 1953,
+   "n_any": 669,
+   "n_required": 593,
+   "a": 0.3425,
+   "r": 0.3036
   },
   {
    "f": "Software engineering",
    "s": "Observability",
    "c": "DevOps",
-   "n": 2041,
-   "n_any": 682,
-   "n_required": 455,
-   "a": 0.3341,
-   "r": 0.2229
+   "n": 1953,
+   "n_any": 659,
+   "n_required": 441,
+   "a": 0.3374,
+   "r": 0.2258
   },
   {
    "f": "Software engineering",
    "s": "LLMs / GenAI",
    "c": "AI/ML",
-   "n": 2041,
-   "n_any": 561,
-   "n_required": 498,
-   "a": 0.2749,
-   "r": 0.244
-  },
-  {
-   "f": "Software engineering",
-   "s": "AWS",
-   "c": "Cloud",
-   "n": 2041,
-   "n_any": 547,
-   "n_required": 485,
-   "a": 0.268,
-   "r": 0.2376
+   "n": 1953,
+   "n_any": 534,
+   "n_required": 473,
+   "a": 0.2734,
+   "r": 0.2422
   },
   {
    "f": "Software engineering",
    "s": "Kubernetes",
    "c": "DevOps",
-   "n": 2041,
-   "n_any": 533,
-   "n_required": 490,
-   "a": 0.2611,
-   "r": 0.2401
+   "n": 1953,
+   "n_any": 509,
+   "n_required": 470,
+   "a": 0.2606,
+   "r": 0.2407
   },
   {
    "f": "Software engineering",
    "s": "TypeScript",
    "c": "Language",
-   "n": 2041,
-   "n_any": 530,
-   "n_required": 471,
-   "a": 0.2597,
-   "r": 0.2308
+   "n": 1953,
+   "n_any": 508,
+   "n_required": 455,
+   "a": 0.2601,
+   "r": 0.233
+  },
+  {
+   "f": "Software engineering",
+   "s": "AWS",
+   "c": "Cloud",
+   "n": 1953,
+   "n_any": 500,
+   "n_required": 448,
+   "a": 0.256,
+   "r": 0.2294
   },
   {
    "f": "Software engineering",
    "s": "Java",
    "c": "Language",
-   "n": 2041,
-   "n_any": 529,
-   "n_required": 485,
-   "a": 0.2592,
-   "r": 0.2376
+   "n": 1953,
+   "n_any": 483,
+   "n_required": 459,
+   "a": 0.2473,
+   "r": 0.235
   },
   {
    "f": "Software engineering",
    "s": "Go",
    "c": "Language",
-   "n": 2041,
-   "n_any": 513,
-   "n_required": 460,
-   "a": 0.2513,
-   "r": 0.2254
+   "n": 1953,
+   "n_any": 481,
+   "n_required": 435,
+   "a": 0.2463,
+   "r": 0.2227
   },
   {
    "f": "Software engineering",
    "s": "Machine learning",
    "c": "AI/ML",
-   "n": 2041,
-   "n_any": 473,
-   "n_required": 404,
-   "a": 0.2317,
-   "r": 0.1979
+   "n": 1953,
+   "n_any": 460,
+   "n_required": 390,
+   "a": 0.2355,
+   "r": 0.1997
   },
   {
    "f": "Software engineering",
    "s": "React",
    "c": "Frontend",
-   "n": 2041,
-   "n_any": 467,
-   "n_required": 421,
-   "a": 0.2288,
-   "r": 0.2063
+   "n": 1953,
+   "n_any": 456,
+   "n_required": 414,
+   "a": 0.2335,
+   "r": 0.212
   },
   {
    "f": "Software engineering",
    "s": "C++",
    "c": "Language",
-   "n": 2041,
-   "n_any": 440,
-   "n_required": 409,
-   "a": 0.2156,
-   "r": 0.2004
+   "n": 1953,
+   "n_any": 406,
+   "n_required": 390,
+   "a": 0.2079,
+   "r": 0.1997
   },
   {
    "f": "Software engineering",
    "s": "CI/CD",
    "c": "DevOps",
-   "n": 2041,
-   "n_any": 360,
-   "n_required": 290,
-   "a": 0.1764,
-   "r": 0.1421
+   "n": 1953,
+   "n_any": 346,
+   "n_required": 279,
+   "a": 0.1772,
+   "r": 0.1429
   },
   {
    "f": "Software engineering",
    "s": "JavaScript",
    "c": "Language",
-   "n": 2041,
-   "n_any": 358,
-   "n_required": 334,
-   "a": 0.1754,
-   "r": 0.1636
+   "n": 1953,
+   "n_any": 346,
+   "n_required": 327,
+   "a": 0.1772,
+   "r": 0.1674
   },
   {
    "f": "Software engineering",
    "s": "Docker",
    "c": "DevOps",
-   "n": 2041,
-   "n_any": 297,
-   "n_required": 268,
-   "a": 0.1455,
-   "r": 0.1313
+   "n": 1953,
+   "n_any": 275,
+   "n_required": 252,
+   "a": 0.1408,
+   "r": 0.129
   },
   {
    "f": "Software engineering",
    "s": "Streaming",
    "c": "Streaming",
-   "n": 2041,
-   "n_any": 280,
-   "n_required": 230,
-   "a": 0.1372,
-   "r": 0.1127
+   "n": 1953,
+   "n_any": 271,
+   "n_required": 223,
+   "a": 0.1388,
+   "r": 0.1142
   },
   {
    "f": "Software engineering",
    "s": "GCP",
    "c": "Cloud",
-   "n": 2041,
-   "n_any": 274,
-   "n_required": 251,
-   "a": 0.1342,
-   "r": 0.123
+   "n": 1953,
+   "n_any": 247,
+   "n_required": 230,
+   "a": 0.1265,
+   "r": 0.1178
   },
   {
    "f": "Software engineering",
-   "s": "Azure",
-   "c": "Cloud",
-   "n": 2041,
-   "n_any": 246,
-   "n_required": 229,
-   "a": 0.1205,
-   "r": 0.1122
+   "s": "Git",
+   "c": "DevOps",
+   "n": 1953,
+   "n_any": 233,
+   "n_required": 202,
+   "a": 0.1193,
+   "r": 0.1034
   },
   {
    "f": "Software engineering",
    "s": "Spark",
    "c": "Data processing",
-   "n": 2041,
-   "n_any": 239,
-   "n_required": 140,
-   "a": 0.1171,
+   "n": 1953,
+   "n_any": 232,
+   "n_required": 134,
+   "a": 0.1188,
    "r": 0.0686
   },
   {
    "f": "Software engineering",
    "s": "PostgreSQL",
    "c": "Database",
-   "n": 2041,
-   "n_any": 237,
-   "n_required": 199,
-   "a": 0.1161,
-   "r": 0.0975
-  },
-  {
-   "f": "Software engineering",
-   "s": "Git",
-   "c": "DevOps",
-   "n": 2041,
-   "n_any": 237,
-   "n_required": 206,
-   "a": 0.1161,
-   "r": 0.1009
+   "n": 1953,
+   "n_any": 226,
+   "n_required": 193,
+   "a": 0.1157,
+   "r": 0.0988
   }
  ],
  "pay": [
@@ -1507,55 +1477,55 @@
    "s": "Rust",
    "n": 309,
    "w": 277492.0,
-   "o": 225035.0,
-   "p": 0.2331
+   "o": 225053.0,
+   "p": 0.233
   },
   {
    "f": "All tech roles",
    "s": "Machine learning",
    "n": 1594,
-   "w": 244337.0,
-   "o": 221250.0,
-   "p": 0.1043
+   "w": 244404.0,
+   "o": 221270.0,
+   "p": 0.1046
   },
   {
    "f": "All tech roles",
    "s": "LLMs / GenAI",
    "n": 1586,
    "w": 244662.0,
-   "o": 225449.0,
-   "p": 0.0852
+   "o": 225603.0,
+   "p": 0.0845
   },
   {
    "f": "All tech roles",
    "s": "C++",
-   "n": 523,
-   "w": 243421.0,
-   "o": 226900.0,
-   "p": 0.0728
+   "n": 524,
+   "w": 243962.0,
+   "o": 226971.0,
+   "p": 0.0749
   },
   {
    "f": "All tech roles",
    "s": "Figma",
    "n": 62,
    "w": 236540.0,
-   "o": 220552.0,
-   "p": 0.0725
+   "o": 220448.0,
+   "p": 0.073
   },
   {
    "f": "All tech roles",
    "s": "Distributed systems",
-   "n": 1172,
-   "w": 243437.0,
-   "o": 228669.0,
-   "p": 0.0646
+   "n": 1173,
+   "w": 243406.0,
+   "o": 228818.0,
+   "p": 0.0638
   },
   {
    "f": "All tech roles",
    "s": "Flink",
    "n": 92,
    "w": 245551.0,
-   "o": 231169.0,
+   "o": 231174.0,
    "p": 0.0622
   },
   {
@@ -1569,74 +1539,74 @@
   {
    "f": "All tech roles",
    "s": "ETL/ELT",
-   "n": 579,
-   "w": 229744.0,
-   "o": 220874.0,
-   "p": 0.0402
-  },
-  {
-   "f": "All tech roles",
-   "s": "A/B testing",
-   "n": 562,
-   "w": 245926.0,
-   "o": 236732.0,
+   "n": 580,
+   "w": 229617.0,
+   "o": 221033.0,
    "p": 0.0388
   },
   {
    "f": "All tech roles",
-   "s": "Terraform",
-   "n": 542,
-   "w": 222294.0,
-   "o": 214429.0,
-   "p": 0.0367
+   "s": "A/B testing",
+   "n": 563,
+   "w": 245905.0,
+   "o": 236783.0,
+   "p": 0.0385
   },
   {
    "f": "All tech roles",
-   "s": "Observability",
-   "n": 1325,
-   "w": 229916.0,
-   "o": 223944.0,
-   "p": 0.0267
+   "s": "Terraform",
+   "n": 543,
+   "w": 222363.0,
+   "o": 214920.0,
+   "p": 0.0346
   },
   {
    "f": "All tech roles",
    "s": "Scala",
    "n": 151,
    "w": 216003.0,
-   "o": 210513.0,
-   "p": 0.0261
+   "o": 210692.0,
+   "p": 0.0252
+  },
+  {
+   "f": "All tech roles",
+   "s": "Observability",
+   "n": 1327,
+   "w": 229810.0,
+   "o": 224253.0,
+   "p": 0.0248
   },
   {
    "f": "All tech roles",
    "s": "Snowflake",
    "n": 370,
    "w": 235798.0,
-   "o": 230476.0,
-   "p": 0.0231
+   "o": 230586.0,
+   "p": 0.0226
   },
   {
    "f": "All tech roles",
    "s": "PyTorch",
    "n": 149,
    "w": 255134.0,
-   "o": 249591.0,
+   "o": 249602.0,
    "p": 0.0222
   },
   {
    "f": "All tech roles",
    "s": "Salesforce",
-   "n": 177,
-   "w": 217798.0,
-   "o": 214286.0,
-   "p": 0.0164
+   "n": 178,
+   "w": 217630.0,
+   "o": 214211.0,
+   "p": 0.016
   },
   {
    "f": "All tech roles",
    "s": "Linux",
    "n": 349,
-   "w": 212130.0,
-   "o": 210011.0,
-   "p": 0.0101
+   "w": 212547.0,
+   "o": 210090.0,
+   "p": 0.0117
   },
   {
    "f": "All tech roles",
@@ -1651,39 +1621,39 @@
    "s": "BigQuery",
    "n": 93,
    "w": 232144.0,
-   "o": 230372.0,
-   "p": 0.0077
+   "o": 230390.0,
+   "p": 0.0076
   },
   {
    "f": "All tech roles",
    "s": "Kubernetes",
-   "n": 1023,
-   "w": 225397.0,
-   "o": 224035.0,
-   "p": 0.0061
+   "n": 1024,
+   "w": 225431.0,
+   "o": 224567.0,
+   "p": 0.0038
   },
   {
    "f": "All tech roles",
    "s": "TypeScript",
-   "n": 747,
-   "w": 221643.0,
-   "o": 221053.0,
-   "p": 0.0027
+   "n": 748,
+   "w": 221667.0,
+   "o": 221233.0,
+   "p": 0.002
   },
   {
    "f": "All tech roles",
    "s": "MySQL",
    "n": 98,
    "w": 225352.0,
-   "o": 225531.0,
-   "p": -0.0008
+   "o": 225804.0,
+   "p": -0.002
   },
   {
    "f": "All tech roles",
    "s": "Django/Flask/FastAPI",
    "n": 45,
    "w": 225213.0,
-   "o": 227487.0,
+   "o": 227499.0,
    "p": -0.01
   },
   {
@@ -1691,88 +1661,88 @@
    "s": "Airflow",
    "n": 173,
    "w": 222453.0,
-   "o": 224844.0,
-   "p": -0.0106
+   "o": 224856.0,
+   "p": -0.0107
   },
   {
    "f": "All tech roles",
    "s": "Data modeling",
    "n": 403,
    "w": 217208.0,
-   "o": 220387.0,
-   "p": -0.0144
+   "o": 220200.0,
+   "p": -0.0136
   },
   {
    "f": "All tech roles",
    "s": "Security (IAM/SOC2)",
-   "n": 580,
-   "w": 220860.0,
-   "o": 224510.0,
-   "p": -0.0163
+   "n": 581,
+   "w": 220979.0,
+   "o": 224735.0,
+   "p": -0.0167
   },
   {
    "f": "All tech roles",
    "s": "Redis",
    "n": 141,
    "w": 222177.0,
-   "o": 226140.0,
-   "p": -0.0175
+   "o": 226384.0,
+   "p": -0.0186
   },
   {
    "f": "All tech roles",
    "s": "Docker",
    "n": 596,
    "w": 219273.0,
-   "o": 223497.0,
-   "p": -0.0189
+   "o": 223713.0,
+   "p": -0.0198
   },
   {
    "f": "All tech roles",
    "s": "RAG / vector search",
    "n": 303,
    "w": 225342.0,
-   "o": 230040.0,
-   "p": -0.0204
+   "o": 230089.0,
+   "p": -0.0206
   },
   {
    "f": "All tech roles",
    "s": "Data quality",
    "n": 236,
    "w": 221292.0,
-   "o": 226446.0,
+   "o": 226452.0,
    "p": -0.0228
   },
   {
    "f": "All tech roles",
    "s": "CI/CD",
-   "n": 788,
-   "w": 212735.0,
-   "o": 218774.0,
-   "p": -0.0276
+   "n": 789,
+   "w": 212846.0,
+   "o": 218992.0,
+   "p": -0.0281
   },
   {
    "f": "All tech roles",
    "s": "Go",
-   "n": 873,
-   "w": 219701.0,
-   "o": 226321.0,
-   "p": -0.0293
+   "n": 875,
+   "w": 219833.0,
+   "o": 226353.0,
+   "p": -0.0288
   },
   {
    "f": "All tech roles",
    "s": "Spark",
    "n": 554,
    "w": 221048.0,
-   "o": 227899.0,
-   "p": -0.0301
+   "o": 227952.0,
+   "p": -0.0303
   },
   {
    "f": "All tech roles",
    "s": "Kotlin",
    "n": 236,
    "w": 218309.0,
-   "o": 225316.0,
-   "p": -0.0311
+   "o": 225539.0,
+   "p": -0.0321
   },
   {
    "f": "All tech roles",
@@ -1784,210 +1754,210 @@
   },
   {
    "f": "All tech roles",
-   "s": "PostgreSQL",
-   "n": 359,
-   "w": 211709.0,
-   "o": 220231.0,
-   "p": -0.0387
-  },
-  {
-   "f": "All tech roles",
    "s": "GCP",
    "n": 744,
    "w": 214577.0,
-   "o": 223269.0,
+   "o": 223258.0,
    "p": -0.0389
+  },
+  {
+   "f": "All tech roles",
+   "s": "PostgreSQL",
+   "n": 359,
+   "w": 211709.0,
+   "o": 220600.0,
+   "p": -0.0403
   },
   {
    "f": "All tech roles",
    "s": "Statistics",
    "n": 458,
    "w": 220739.0,
-   "o": 229990.0,
-   "p": -0.0402
-  },
-  {
-   "f": "All tech roles",
-   "s": "Swift",
-   "n": 77,
-   "w": 213870.0,
-   "o": 223218.0,
-   "p": -0.0419
+   "o": 230071.0,
+   "p": -0.0406
   },
   {
    "f": "All tech roles",
    "s": "Streaming",
    "n": 439,
    "w": 219790.0,
-   "o": 229451.0,
-   "p": -0.0421
+   "o": 229431.0,
+   "p": -0.042
   },
   {
    "f": "All tech roles",
    "s": "Python",
-   "n": 2150,
-   "w": 217755.0,
-   "o": 227599.0,
-   "p": -0.0433
+   "n": 2151,
+   "w": 217851.0,
+   "o": 227598.0,
+   "p": -0.0428
+  },
+  {
+   "f": "All tech roles",
+   "s": "Swift",
+   "n": 77,
+   "w": 213870.0,
+   "o": 223442.0,
+   "p": -0.0428
   },
   {
    "f": "All tech roles",
    "s": "C#",
    "n": 147,
    "w": 200017.0,
-   "o": 209434.0,
-   "p": -0.045
+   "o": 209598.0,
+   "p": -0.0457
   },
   {
    "f": "All tech roles",
    "s": "dbt",
    "n": 170,
    "w": 213347.0,
-   "o": 225210.0,
-   "p": -0.0527
+   "o": 225183.0,
+   "p": -0.0526
   },
   {
    "f": "All tech roles",
    "s": "Azure",
    "n": 624,
    "w": 209762.0,
-   "o": 221573.0,
-   "p": -0.0533
+   "o": 221488.0,
+   "p": -0.0529
   },
   {
    "f": "All tech roles",
    "s": "GraphQL",
    "n": 118,
    "w": 219168.0,
-   "o": 231672.0,
-   "p": -0.054
+   "o": 231774.0,
+   "p": -0.0544
   },
   {
    "f": "All tech roles",
-   "s": "React",
-   "n": 557,
-   "w": 215301.0,
-   "o": 227713.0,
+   "s": "Excel",
+   "n": 244,
+   "w": 214609.0,
+   "o": 226986.0,
    "p": -0.0545
   },
   {
    "f": "All tech roles",
+   "s": "React",
+   "n": 558,
+   "w": 215249.0,
+   "o": 227750.0,
+   "p": -0.0549
+  },
+  {
+   "f": "All tech roles",
    "s": "JavaScript",
-   "n": 541,
-   "w": 202019.0,
-   "o": 213976.0,
-   "p": -0.0559
+   "n": 542,
+   "w": 202130.0,
+   "o": 214182.0,
+   "p": -0.0563
   },
   {
    "f": "All tech roles",
    "s": "Delta Lake / Iceberg",
    "n": 277,
    "w": 217838.0,
-   "o": 230931.0,
-   "p": -0.0567
-  },
-  {
-   "f": "All tech roles",
-   "s": "Excel",
-   "n": 243,
-   "w": 214241.0,
-   "o": 227148.0,
-   "p": -0.0568
+   "o": 230855.0,
+   "p": -0.0564
   },
   {
    "f": "All tech roles",
    "s": "DynamoDB",
    "n": 73,
    "w": 216969.0,
-   "o": 230171.0,
-   "p": -0.0574
+   "o": 230390.0,
+   "p": -0.0583
   },
   {
    "f": "All tech roles",
    "s": "ClickHouse",
    "n": 108,
    "w": 210491.0,
-   "o": 223849.0,
-   "p": -0.0597
+   "o": 223981.0,
+   "p": -0.0602
   },
   {
    "f": "All tech roles",
    "s": "AWS",
-   "n": 1270,
-   "w": 213980.0,
-   "o": 227736.0,
-   "p": -0.0604
+   "n": 1271,
+   "w": 213859.0,
+   "o": 227818.0,
+   "p": -0.0613
   },
   {
    "f": "All tech roles",
    "s": "Databricks",
    "n": 343,
    "w": 216405.0,
-   "o": 230579.0,
-   "p": -0.0615
+   "o": 230643.0,
+   "p": -0.0617
   },
   {
    "f": "All tech roles",
    "s": "Kafka",
    "n": 266,
    "w": 214873.0,
-   "o": 229049.0,
-   "p": -0.0619
+   "o": 229129.0,
+   "p": -0.0622
   },
   {
    "f": "All tech roles",
    "s": "Cassandra",
    "n": 26,
    "w": 205792.0,
-   "o": 220288.0,
-   "p": -0.0658
+   "o": 220712.0,
+   "p": -0.0676
   },
   {
    "f": "All tech roles",
    "s": "Java",
-   "n": 707,
-   "w": 214197.0,
-   "o": 231132.0,
-   "p": -0.0733
+   "n": 709,
+   "w": 214286.0,
+   "o": 231201.0,
+   "p": -0.0732
   },
   {
    "f": "All tech roles",
    "s": "gRPC",
    "n": 69,
    "w": 211427.0,
-   "o": 229417.0,
-   "p": -0.0784
+   "o": 229501.0,
+   "p": -0.0788
   },
   {
    "f": "All tech roles",
    "s": "Node.js",
-   "n": 97,
-   "w": 205266.0,
-   "o": 223032.0,
-   "p": -0.0797
+   "n": 102,
+   "w": 206331.0,
+   "o": 224925.0,
+   "p": -0.0827
   },
   {
    "f": "All tech roles",
    "s": "Microservices",
    "n": 148,
    "w": 210907.0,
-   "o": 230099.0,
-   "p": -0.0834
+   "o": 230172.0,
+   "p": -0.0837
   },
   {
    "f": "All tech roles",
    "s": "Bash/Shell",
    "n": 113,
    "w": 179993.0,
-   "o": 196620.0,
-   "p": -0.0846
+   "o": 196824.0,
+   "p": -0.0855
   },
   {
    "f": "All tech roles",
    "s": "Ruby",
    "n": 246,
    "w": 205442.0,
-   "o": 224760.0,
+   "o": 224747.0,
    "p": -0.0859
   },
   {
@@ -2001,17 +1971,17 @@
   {
    "f": "All tech roles",
    "s": "SQL",
-   "n": 762,
-   "w": 210979.0,
-   "o": 233724.0,
-   "p": -0.0973
+   "n": 764,
+   "w": 210933.0,
+   "o": 233718.0,
+   "p": -0.0975
   },
   {
    "f": "All tech roles",
    "s": "Git",
    "n": 456,
    "w": 195924.0,
-   "o": 217857.0,
+   "o": 217868.0,
    "p": -0.1007
   },
   {
@@ -2035,7 +2005,7 @@
    "s": "Looker",
    "n": 37,
    "w": 178822.0,
-   "o": 202603.0,
+   "o": 202614.0,
    "p": -0.1174
   },
   {
@@ -2049,10 +2019,10 @@
   {
    "f": "All tech roles",
    "s": "REST APIs",
-   "n": 135,
-   "w": 174187.0,
-   "o": 207247.0,
-   "p": -0.1595
+   "n": 136,
+   "w": 174561.0,
+   "o": 207960.0,
+   "p": -0.1606
   },
   {
    "f": "All tech roles",
@@ -2075,16 +2045,16 @@
    "s": "Elasticsearch",
    "n": 62,
    "w": 182194.0,
-   "o": 225998.0,
-   "p": -0.1938
+   "o": 226207.0,
+   "p": -0.1946
   },
   {
    "f": "All tech roles",
    "s": "Agile/Scrum",
-   "n": 288,
-   "w": 180850.0,
-   "o": 228766.0,
-   "p": -0.2095
+   "n": 289,
+   "w": 180776.0,
+   "o": 229016.0,
+   "p": -0.2106
   },
   {
    "f": "All tech roles",
@@ -2099,8 +2069,8 @@
    "s": "Vue",
    "n": 54,
    "w": 157046.0,
-   "o": 227405.0,
-   "p": -0.3094
+   "o": 228002.0,
+   "p": -0.3112
   },
   {
    "f": "Analytics & BI",
@@ -2115,8 +2085,8 @@
    "s": "LLMs / GenAI",
    "n": 36,
    "w": 174294.0,
-   "o": 193962.0,
-   "p": -0.1014
+   "o": 190587.0,
+   "p": -0.0855
   },
   {
    "f": "Analytics & BI",
@@ -2595,56 +2565,56 @@
    "s": "LLMs / GenAI",
    "n": 41,
    "w": 211427.0,
-   "o": 191339.0,
-   "p": 0.105
+   "o": 192656.0,
+   "p": 0.0974
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Observability",
    "n": 126,
    "w": 210945.0,
-   "o": 197428.0,
-   "p": 0.0685
+   "o": 198870.0,
+   "p": 0.0607
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Machine learning",
    "n": 53,
    "w": 214363.0,
-   "o": 209553.0,
-   "p": 0.023
-  },
-  {
-   "f": "Platform, DevOps & SRE",
-   "s": "Docker",
-   "n": 69,
-   "w": 206428.0,
-   "o": 205543.0,
-   "p": 0.0043
-  },
-  {
-   "f": "Platform, DevOps & SRE",
-   "s": "CI/CD",
-   "n": 88,
-   "w": 202602.0,
-   "o": 202214.0,
-   "p": 0.0019
+   "o": 210402.0,
+   "p": 0.0188
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Git",
    "n": 44,
    "w": 200710.0,
-   "o": 200441.0,
-   "p": 0.0013
+   "o": 200886.0,
+   "p": -0.0009
+  },
+  {
+   "f": "Platform, DevOps & SRE",
+   "s": "Docker",
+   "n": 69,
+   "w": 206428.0,
+   "o": 206643.0,
+   "p": -0.001
+  },
+  {
+   "f": "Platform, DevOps & SRE",
+   "s": "CI/CD",
+   "n": 88,
+   "w": 202602.0,
+   "o": 203264.0,
+   "p": -0.0033
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "GCP",
    "n": 61,
    "w": 204703.0,
-   "o": 205631.0,
-   "p": -0.0045
+   "o": 205769.0,
+   "p": -0.0052
   },
   {
    "f": "Platform, DevOps & SRE",
@@ -2656,59 +2626,51 @@
   },
   {
    "f": "Platform, DevOps & SRE",
-   "s": "Terraform",
-   "n": 127,
-   "w": 205108.0,
-   "o": 208015.0,
-   "p": -0.014
-  },
-  {
-   "f": "Platform, DevOps & SRE",
    "s": "Bash/Shell",
    "n": 25,
    "w": 198816.0,
-   "o": 201946.0,
-   "p": -0.0155
+   "o": 202554.0,
+   "p": -0.0185
+  },
+  {
+   "f": "Platform, DevOps & SRE",
+   "s": "Terraform",
+   "n": 127,
+   "w": 205108.0,
+   "o": 209216.0,
+   "p": -0.0196
+  },
+  {
+   "f": "Platform, DevOps & SRE",
+   "s": "Security (IAM/SOC2)",
+   "n": 59,
+   "w": 207533.0,
+   "o": 212929.0,
+   "p": -0.0253
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Kubernetes",
    "n": 121,
    "w": 203293.0,
-   "o": 207680.0,
-   "p": -0.0211
-  },
-  {
-   "f": "Platform, DevOps & SRE",
-   "s": "Security (IAM/SOC2)",
-   "n": 59,
-   "w": 206435.0,
-   "o": 212034.0,
-   "p": -0.0264
+   "o": 209956.0,
+   "p": -0.0317
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Linux",
    "n": 66,
-   "w": 196192.0,
-   "o": 206017.0,
-   "p": -0.0477
+   "w": 198401.0,
+   "o": 206508.0,
+   "p": -0.0393
   },
   {
    "f": "Platform, DevOps & SRE",
    "s": "Go",
    "n": 82,
-   "w": 194980.0,
+   "w": 195790.0,
    "o": 214297.0,
-   "p": -0.0901
-  },
-  {
-   "f": "Platform, DevOps & SRE",
-   "s": "AWS",
-   "n": 125,
-   "w": 201396.0,
-   "o": 230104.0,
-   "p": -0.1248
+   "p": -0.0864
   },
   {
    "f": "Platform, DevOps & SRE",
@@ -2720,11 +2682,19 @@
   },
   {
    "f": "Platform, DevOps & SRE",
+   "s": "AWS",
+   "n": 125,
+   "w": 201396.0,
+   "o": 230356.0,
+   "p": -0.1257
+  },
+  {
+   "f": "Platform, DevOps & SRE",
    "s": "Python",
    "n": 118,
-   "w": 194816.0,
+   "w": 196693.0,
    "o": 232156.0,
-   "p": -0.1608
+   "p": -0.1528
   },
   {
    "f": "Security",
@@ -2762,9 +2732,9 @@
    "f": "Security",
    "s": "Machine learning",
    "n": 126,
-   "w": 244973.0,
+   "w": 245823.0,
    "o": 224746.0,
-   "p": 0.09
+   "p": 0.0938
   },
   {
    "f": "Security",
@@ -2824,19 +2794,19 @@
   },
   {
    "f": "Security",
+   "s": "CI/CD",
+   "n": 121,
+   "w": 225685.0,
+   "o": 225637.0,
+   "p": 0.0002
+  },
+  {
+   "f": "Security",
    "s": "Observability",
    "n": 71,
    "w": 221298.0,
    "o": 221886.0,
    "p": -0.0027
-  },
-  {
-   "f": "Security",
-   "s": "CI/CD",
-   "n": 121,
-   "w": 224904.0,
-   "o": 225637.0,
-   "p": -0.0032
   },
   {
    "f": "Security",
@@ -2947,7 +2917,7 @@
    "s": "Rust",
    "n": 212,
    "w": 267933.0,
-   "o": 225376.0,
+   "o": 225382.0,
    "p": 0.1888
   },
   {
@@ -2955,72 +2925,72 @@
    "s": "Salesforce",
    "n": 70,
    "w": 247580.0,
-   "o": 219156.0,
-   "p": 0.1297
+   "o": 219428.0,
+   "p": 0.1283
   },
   {
    "f": "Software engineering",
    "s": "Figma",
    "n": 34,
    "w": 242684.0,
-   "o": 218182.0,
-   "p": 0.1123
+   "o": 217925.0,
+   "p": 0.1136
   },
   {
    "f": "Software engineering",
    "s": "A/B testing",
-   "n": 237,
-   "w": 247225.0,
-   "o": 227857.0,
-   "p": 0.085
+   "n": 238,
+   "w": 247169.0,
+   "o": 228013.0,
+   "p": 0.084
   },
   {
    "f": "Software engineering",
    "s": "Machine learning",
    "n": 496,
    "w": 242195.0,
-   "o": 227084.0,
-   "p": 0.0665
+   "o": 227048.0,
+   "p": 0.0667
   },
   {
    "f": "Software engineering",
    "s": "Snowflake",
    "n": 152,
    "w": 248886.0,
-   "o": 233451.0,
-   "p": 0.0661
+   "o": 233718.0,
+   "p": 0.0649
   },
   {
    "f": "Software engineering",
    "s": "LLMs / GenAI",
    "n": 626,
    "w": 241281.0,
-   "o": 229745.0,
-   "p": 0.0502
+   "o": 229837.0,
+   "p": 0.0498
   },
   {
    "f": "Software engineering",
    "s": "Distributed systems",
-   "n": 786,
-   "w": 239021.0,
-   "o": 227884.0,
-   "p": 0.0489
+   "n": 787,
+   "w": 238980.0,
+   "o": 228107.0,
+   "p": 0.0477
   },
   {
    "f": "Software engineering",
    "s": "Linux",
    "n": 132,
    "w": 233808.0,
-   "o": 224941.0,
-   "p": 0.0394
+   "o": 224814.0,
+   "p": 0.04
   },
   {
    "f": "Software engineering",
    "s": "C++",
-   "n": 352,
-   "w": 233720.0,
-   "o": 227604.0,
-   "p": 0.0269
+   "n": 353,
+   "w": 234551.0,
+   "o": 227693.0,
+   "p": 0.0301
   },
   {
    "f": "Software engineering",
@@ -3035,24 +3005,8 @@
    "s": "Statistics",
    "n": 94,
    "w": 234132.0,
-   "o": 229572.0,
-   "p": 0.0199
-  },
-  {
-   "f": "Software engineering",
-   "s": "Terraform",
-   "n": 204,
-   "w": 226206.0,
-   "o": 223461.0,
-   "p": 0.0123
-  },
-  {
-   "f": "Software engineering",
-   "s": "Observability",
-   "n": 749,
-   "w": 229317.0,
-   "o": 226636.0,
-   "p": 0.0118
+   "o": 229748.0,
+   "p": 0.0191
   },
   {
    "f": "Software engineering",
@@ -3064,27 +3018,43 @@
   },
   {
    "f": "Software engineering",
+   "s": "Terraform",
+   "n": 205,
+   "w": 226371.0,
+   "o": 223936.0,
+   "p": 0.0109
+  },
+  {
+   "f": "Software engineering",
+   "s": "Observability",
+   "n": 751,
+   "w": 229132.0,
+   "o": 226933.0,
+   "p": 0.0097
+  },
+  {
+   "f": "Software engineering",
    "s": "MySQL",
    "n": 98,
    "w": 225352.0,
-   "o": 225531.0,
-   "p": -0.0008
+   "o": 225804.0,
+   "p": -0.002
   },
   {
    "f": "Software engineering",
    "s": "Airflow",
    "n": 48,
    "w": 218868.0,
-   "o": 219769.0,
-   "p": -0.0041
+   "o": 219788.0,
+   "p": -0.0042
   },
   {
    "f": "Software engineering",
    "s": "Python",
-   "n": 786,
-   "w": 224779.0,
-   "o": 227160.0,
-   "p": -0.0105
+   "n": 787,
+   "w": 224751.0,
+   "o": 227092.0,
+   "p": -0.0103
   },
   {
    "f": "Software engineering",
@@ -3097,33 +3067,33 @@
   {
    "f": "Software engineering",
    "s": "Kubernetes",
-   "n": 538,
-   "w": 224898.0,
-   "o": 228166.0,
-   "p": -0.0143
+   "n": 539,
+   "w": 224963.0,
+   "o": 228656.0,
+   "p": -0.0162
   },
   {
    "f": "Software engineering",
    "s": "Kotlin",
    "n": 218,
    "w": 218693.0,
-   "o": 225252.0,
-   "p": -0.0291
+   "o": 225494.0,
+   "p": -0.0302
   },
   {
    "f": "Software engineering",
    "s": "TypeScript",
-   "n": 503,
-   "w": 218804.0,
-   "o": 226373.0,
-   "p": -0.0334
+   "n": 504,
+   "w": 218846.0,
+   "o": 226595.0,
+   "p": -0.0342
   },
   {
    "f": "Software engineering",
    "s": "Django/Flask/FastAPI",
    "n": 38,
    "w": 213509.0,
-   "o": 221497.0,
+   "o": 221512.0,
    "p": -0.0361
   },
   {
@@ -3131,55 +3101,55 @@
    "s": "Redis",
    "n": 105,
    "w": 215157.0,
-   "o": 223639.0,
-   "p": -0.0379
+   "o": 223727.0,
+   "p": -0.0383
+  },
+  {
+   "f": "Software engineering",
+   "s": "Go",
+   "n": 532,
+   "w": 220130.0,
+   "o": 228971.0,
+   "p": -0.0386
   },
   {
    "f": "Software engineering",
    "s": "Swift",
    "n": 72,
    "w": 217642.0,
-   "o": 226264.0,
-   "p": -0.0381
-  },
-  {
-   "f": "Software engineering",
-   "s": "Go",
-   "n": 530,
-   "w": 220038.0,
-   "o": 228929.0,
-   "p": -0.0388
+   "o": 226458.0,
+   "p": -0.0389
   },
   {
    "f": "Software engineering",
    "s": "RAG / vector search",
    "n": 123,
    "w": 214882.0,
-   "o": 223749.0,
-   "p": -0.0396
+   "o": 223763.0,
+   "p": -0.0397
   },
   {
    "f": "Software engineering",
    "s": "ETL/ELT",
-   "n": 216,
-   "w": 220157.0,
-   "o": 229297.0,
-   "p": -0.0399
+   "n": 217,
+   "w": 219861.0,
+   "o": 229549.0,
+   "p": -0.0422
   },
   {
    "f": "Software engineering",
    "s": "Data quality",
    "n": 55,
    "w": 219491.0,
-   "o": 229329.0,
-   "p": -0.0429
+   "o": 229345.0,
+   "p": -0.043
   },
   {
    "f": "Software engineering",
    "s": "Flink",
    "n": 43,
    "w": 219725.0,
-   "o": 230607.0,
+   "o": 230617.0,
    "p": -0.0472
   },
   {
@@ -3187,144 +3157,152 @@
    "s": "PostgreSQL",
    "n": 242,
    "w": 215606.0,
-   "o": 227157.0,
-   "p": -0.0509
+   "o": 227508.0,
+   "p": -0.0523
   },
   {
    "f": "Software engineering",
    "s": "dbt",
    "n": 41,
    "w": 222420.0,
-   "o": 234902.0,
-   "p": -0.0531
+   "o": 234793.0,
+   "p": -0.0527
   },
   {
    "f": "Software engineering",
    "s": "DynamoDB",
    "n": 73,
    "w": 216969.0,
-   "o": 230171.0,
-   "p": -0.0574
+   "o": 230390.0,
+   "p": -0.0583
   },
   {
    "f": "Software engineering",
    "s": "Docker",
    "n": 306,
    "w": 216486.0,
-   "o": 229901.0,
-   "p": -0.0584
+   "o": 230053.0,
+   "p": -0.059
   },
   {
    "f": "Software engineering",
    "s": "C#",
    "n": 115,
    "w": 205625.0,
-   "o": 218406.0,
-   "p": -0.0585
+   "o": 218615.0,
+   "p": -0.0594
   },
   {
    "f": "Software engineering",
    "s": "Streaming",
    "n": 298,
    "w": 216945.0,
-   "o": 231613.0,
-   "p": -0.0633
+   "o": 231561.0,
+   "p": -0.0631
   },
   {
    "f": "Software engineering",
    "s": "SQL",
-   "n": 242,
-   "w": 215665.0,
-   "o": 231230.0,
-   "p": -0.0673
+   "n": 243,
+   "w": 215549.0,
+   "o": 231400.0,
+   "p": -0.0685
   },
   {
    "f": "Software engineering",
    "s": "GraphQL",
    "n": 103,
    "w": 215194.0,
-   "o": 231212.0,
-   "p": -0.0693
+   "o": 231328.0,
+   "p": -0.0697
   },
   {
    "f": "Software engineering",
    "s": "React",
-   "n": 483,
-   "w": 212511.0,
-   "o": 228413.0,
-   "p": -0.0696
+   "n": 484,
+   "w": 212455.0,
+   "o": 228446.0,
+   "p": -0.07
   },
   {
    "f": "Software engineering",
    "s": "ClickHouse",
    "n": 74,
    "w": 210903.0,
-   "o": 226942.0,
-   "p": -0.0707
+   "o": 227050.0,
+   "p": -0.0711
   },
   {
    "f": "Software engineering",
    "s": "AWS",
-   "n": 608,
-   "w": 216042.0,
-   "o": 233662.0,
-   "p": -0.0754
+   "n": 609,
+   "w": 215786.0,
+   "o": 233635.0,
+   "p": -0.0764
   },
   {
    "f": "Software engineering",
    "s": "gRPC",
    "n": 69,
    "w": 211427.0,
-   "o": 229417.0,
-   "p": -0.0784
+   "o": 229501.0,
+   "p": -0.0788
   },
   {
    "f": "Software engineering",
    "s": "Spark",
    "n": 238,
    "w": 209233.0,
-   "o": 227471.0,
-   "p": -0.0802
-  },
-  {
-   "f": "Software engineering",
-   "s": "Node.js",
-   "n": 92,
-   "w": 206232.0,
-   "o": 225479.0,
-   "p": -0.0854
+   "o": 227595.0,
+   "p": -0.0807
   },
   {
    "f": "Software engineering",
    "s": "GCP",
    "n": 336,
    "w": 213005.0,
-   "o": 233085.0,
-   "p": -0.0861
+   "o": 233036.0,
+   "p": -0.086
+  },
+  {
+   "f": "Software engineering",
+   "s": "Node.js",
+   "n": 97,
+   "w": 207302.0,
+   "o": 227344.0,
+   "p": -0.0882
+  },
+  {
+   "f": "Software engineering",
+   "s": "Java",
+   "n": 489,
+   "w": 215352.0,
+   "o": 236477.0,
+   "p": -0.0893
   },
   {
    "f": "Software engineering",
    "s": "Security (IAM/SOC2)",
-   "n": 157,
-   "w": 215740.0,
-   "o": 236656.0,
-   "p": -0.0884
+   "n": 158,
+   "w": 215801.0,
+   "o": 237016.0,
+   "p": -0.0895
   },
   {
    "f": "Software engineering",
    "s": "Kafka",
    "n": 166,
    "w": 206894.0,
-   "o": 227217.0,
-   "p": -0.0894
+   "o": 227301.0,
+   "p": -0.0898
   },
   {
    "f": "Software engineering",
-   "s": "Java",
-   "n": 487,
-   "w": 215228.0,
-   "o": 236466.0,
-   "p": -0.0898
+   "s": "Azure",
+   "n": 292,
+   "w": 211312.0,
+   "o": 232185.0,
+   "p": -0.0899
   },
   {
    "f": "Software engineering",
@@ -3336,27 +3314,19 @@
   },
   {
    "f": "Software engineering",
-   "s": "Azure",
-   "n": 292,
-   "w": 211312.0,
-   "o": 232443.0,
-   "p": -0.0909
-  },
-  {
-   "f": "Software engineering",
    "s": "CI/CD",
-   "n": 362,
-   "w": 208088.0,
-   "o": 228915.0,
-   "p": -0.091
+   "n": 363,
+   "w": 208081.0,
+   "o": 229067.0,
+   "p": -0.0916
   },
   {
    "f": "Software engineering",
    "s": "Ruby",
    "n": 161,
    "w": 207397.0,
-   "o": 229172.0,
-   "p": -0.095
+   "o": 229120.0,
+   "p": -0.0948
   },
   {
    "f": "Software engineering",
@@ -3371,72 +3341,72 @@
    "s": "Scala",
    "n": 79,
    "w": 204051.0,
-   "o": 230537.0,
-   "p": -0.1149
+   "o": 230879.0,
+   "p": -0.1162
   },
   {
    "f": "Software engineering",
    "s": "Databricks",
    "n": 126,
    "w": 211835.0,
-   "o": 239968.0,
-   "p": -0.1172
+   "o": 240111.0,
+   "p": -0.1178
   },
   {
    "f": "Software engineering",
    "s": "JavaScript",
-   "n": 304,
-   "w": 199068.0,
-   "o": 225929.0,
-   "p": -0.1189
+   "n": 305,
+   "w": 199186.0,
+   "o": 226041.0,
+   "p": -0.1188
   },
   {
    "f": "Software engineering",
    "s": "Excel",
    "n": 101,
    "w": 211045.0,
-   "o": 240936.0,
-   "p": -0.1241
+   "o": 241025.0,
+   "p": -0.1244
   },
   {
    "f": "Software engineering",
    "s": "Delta Lake / Iceberg",
    "n": 124,
    "w": 209568.0,
-   "o": 240266.0,
-   "p": -0.1278
+   "o": 240095.0,
+   "p": -0.1271
   },
   {
    "f": "Software engineering",
    "s": "Git",
    "n": 199,
    "w": 190913.0,
-   "o": 227596.0,
-   "p": -0.1612
+   "o": 227518.0,
+   "p": -0.1609
   },
   {
    "f": "Software engineering",
    "s": "REST APIs",
-   "n": 87,
-   "w": 185934.0,
-   "o": 221862.0,
-   "p": -0.1619
+   "n": 88,
+   "w": 186378.0,
+   "o": 222673.0,
+   "p": -0.163
   },
   {
    "f": "Software engineering",
    "s": "Agile/Scrum",
-   "n": 136,
-   "w": 191899.0,
-   "o": 235837.0,
-   "p": -0.1863
+   "n": 137,
+   "w": 191662.0,
+   "o": 236291.0,
+   "p": -0.1889
   },
   {
    "f": "Software engineering",
    "s": "Elasticsearch",
    "n": 57,
    "w": 182650.0,
-   "o": 226958.0,
-   "p": -0.1952
+   "o": 227186.0,
+   "p": -0.196
   },
   {
    "f": "Software engineering",
@@ -3451,8 +3421,8 @@
    "s": "Vue",
    "n": 54,
    "w": 157046.0,
-   "o": 227405.0,
-   "p": -0.3094
+   "o": 228002.0,
+   "p": -0.3112
   }
  ],
  "pairs": [
@@ -3460,401 +3430,401 @@
    "f": "Analytics & BI",
    "a": "Python",
    "b": "SQL",
-   "n": 30,
-   "sh": 0.3846,
-   "l": 1.13
+   "n": 31,
+   "sh": 0.3827,
+   "l": 1.14
   },
   {
    "f": "Analytics & BI",
    "a": "SQL",
    "b": "Statistics",
    "n": 24,
-   "sh": 0.3077,
+   "sh": 0.2963,
    "l": 1.1
-  },
-  {
-   "f": "Analytics & BI",
-   "a": "LLMs / GenAI",
-   "b": "SQL",
-   "n": 22,
-   "sh": 0.2821,
-   "l": 1.04
   },
   {
    "f": "Analytics & BI",
    "a": "Python",
    "b": "Statistics",
    "n": 22,
-   "sh": 0.2821,
-   "l": 1.8
+   "sh": 0.2716,
+   "l": 1.82
   },
   {
    "f": "Analytics & BI",
    "a": "Data quality",
    "b": "SQL",
-   "n": 21,
-   "sh": 0.2692,
-   "l": 1.22
+   "n": 22,
+   "sh": 0.2716,
+   "l": 1.23
+  },
+  {
+   "f": "Analytics & BI",
+   "a": "LLMs / GenAI",
+   "b": "SQL",
+   "n": 22,
+   "sh": 0.2716,
+   "l": 1.05
   },
   {
    "f": "Analytics & BI",
    "a": "SQL",
    "b": "Snowflake",
    "n": 21,
-   "sh": 0.2692,
-   "l": 1.22
+   "sh": 0.2593,
+   "l": 1.23
+  },
+  {
+   "f": "Analytics & BI",
+   "a": "SQL",
+   "b": "dbt",
+   "n": 18,
+   "sh": 0.2222,
+   "l": 1.16
   },
   {
    "f": "Analytics & BI",
    "a": "Looker",
    "b": "SQL",
    "n": 18,
-   "sh": 0.2308,
-   "l": 1.15
-  },
-  {
-   "f": "Analytics & BI",
-   "a": "SQL",
-   "b": "dbt",
-   "n": 18,
-   "sh": 0.2308,
-   "l": 1.15
+   "sh": 0.2222,
+   "l": 1.16
   },
   {
    "f": "Analytics & BI",
    "a": "SQL",
    "b": "Tableau",
    "n": 18,
-   "sh": 0.2308,
-   "l": 1.28
+   "sh": 0.2222,
+   "l": 1.22
   },
   {
    "f": "Analytics & BI",
-   "a": "Machine learning",
+   "a": "Data modeling",
    "b": "SQL",
-   "n": 15,
-   "sh": 0.1923,
-   "l": 1.01
+   "n": 17,
+   "sh": 0.2099,
+   "l": 1.04
   },
   {
    "f": "Data engineering",
    "a": "Python",
    "b": "SQL",
-   "n": 60,
-   "sh": 0.48,
+   "n": 58,
+   "sh": 0.4754,
    "l": 1.28
   },
   {
    "f": "Data engineering",
    "a": "Data modeling",
    "b": "SQL",
-   "n": 53,
-   "sh": 0.424,
-   "l": 1.33
+   "n": 51,
+   "sh": 0.418,
+   "l": 1.37
   },
   {
    "f": "Data engineering",
    "a": "SQL",
    "b": "dbt",
-   "n": 51,
-   "sh": 0.408,
-   "l": 1.56
+   "n": 49,
+   "sh": 0.4016,
+   "l": 1.62
   },
   {
    "f": "Data engineering",
    "a": "Data modeling",
    "b": "Python",
-   "n": 50,
-   "sh": 0.4,
-   "l": 1.15
-  },
-  {
-   "f": "Data engineering",
-   "a": "Data quality",
-   "b": "SQL",
    "n": 47,
-   "sh": 0.376,
-   "l": 1.34
+   "sh": 0.3852,
+   "l": 1.15
   },
   {
    "f": "Data engineering",
    "a": "ETL/ELT",
    "b": "Python",
-   "n": 47,
-   "sh": 0.376,
-   "l": 1.2
+   "n": 46,
+   "sh": 0.377,
+   "l": 1.22
   },
   {
    "f": "Data engineering",
-   "a": "Python",
-   "b": "dbt",
-   "n": 45,
-   "sh": 0.36,
-   "l": 1.26
+   "a": "Data quality",
+   "b": "SQL",
+   "n": 44,
+   "sh": 0.3607,
+   "l": 1.35
   },
   {
    "f": "Data engineering",
    "a": "SQL",
    "b": "Snowflake",
-   "n": 45,
-   "sh": 0.36,
+   "n": 43,
+   "sh": 0.3525,
+   "l": 1.42
+  },
+  {
+   "f": "Data engineering",
+   "a": "Python",
+   "b": "dbt",
+   "n": 42,
+   "sh": 0.3443,
+   "l": 1.26
+  },
+  {
+   "f": "Data engineering",
+   "a": "Airflow",
+   "b": "SQL",
+   "n": 41,
+   "sh": 0.3361,
    "l": 1.38
   },
   {
    "f": "Data engineering",
    "a": "Data quality",
    "b": "Python",
-   "n": 44,
-   "sh": 0.352,
-   "l": 1.15
-  },
-  {
-   "f": "Data engineering",
-   "a": "Data modeling",
-   "b": "Data quality",
-   "n": 44,
-   "sh": 0.352,
-   "l": 1.35
+   "n": 40,
+   "sh": 0.3279,
+   "l": 1.12
   },
   {
    "f": "Data science & ML",
    "a": "Machine learning",
    "b": "Python",
-   "n": 364,
-   "sh": 0.5805,
+   "n": 360,
+   "sh": 0.5825,
    "l": 0.99
   },
   {
    "f": "Data science & ML",
    "a": "LLMs / GenAI",
    "b": "Machine learning",
-   "n": 295,
-   "sh": 0.4705,
+   "n": 286,
+   "sh": 0.4628,
    "l": 1.01
   },
   {
    "f": "Data science & ML",
    "a": "LLMs / GenAI",
    "b": "Python",
-   "n": 224,
-   "sh": 0.3573,
+   "n": 220,
+   "sh": 0.356,
    "l": 0.94
   },
   {
    "f": "Data science & ML",
    "a": "Machine learning",
    "b": "Statistics",
-   "n": 190,
-   "sh": 0.303,
+   "n": 188,
+   "sh": 0.3042,
    "l": 0.99
   },
   {
    "f": "Data science & ML",
    "a": "Python",
    "b": "SQL",
-   "n": 182,
-   "sh": 0.2903,
-   "l": 1.33
+   "n": 180,
+   "sh": 0.2913,
+   "l": 1.32
   },
   {
    "f": "Data science & ML",
    "a": "A/B testing",
    "b": "Machine learning",
-   "n": 181,
-   "sh": 0.2887,
-   "l": 1.01
+   "n": 178,
+   "sh": 0.288,
+   "l": 1.0
   },
   {
    "f": "Data science & ML",
    "a": "Python",
    "b": "Statistics",
-   "n": 177,
-   "sh": 0.2823,
-   "l": 1.13
-  },
-  {
-   "f": "Data science & ML",
-   "a": "Machine learning",
-   "b": "SQL",
-   "n": 146,
-   "sh": 0.2329,
-   "l": 0.87
+   "n": 176,
+   "sh": 0.2848,
+   "l": 1.12
   },
   {
    "f": "Data science & ML",
    "a": "A/B testing",
    "b": "Python",
    "n": 146,
-   "sh": 0.2329,
+   "sh": 0.2362,
    "l": 0.99
   },
   {
    "f": "Data science & ML",
    "a": "Machine learning",
+   "b": "SQL",
+   "n": 143,
+   "sh": 0.2314,
+   "l": 0.87
+  },
+  {
+   "f": "Data science & ML",
+   "a": "Machine learning",
    "b": "PyTorch",
-   "n": 138,
-   "sh": 0.2201,
+   "n": 137,
+   "sh": 0.2217,
    "l": 1.17
   },
   {
    "f": "Platform, DevOps & SRE",
    "a": "AWS",
    "b": "Terraform",
-   "n": 101,
-   "sh": 0.5459,
+   "n": 99,
+   "sh": 0.544,
    "l": 1.34
   },
   {
    "f": "Platform, DevOps & SRE",
    "a": "AWS",
    "b": "Kubernetes",
-   "n": 87,
-   "sh": 0.4703,
+   "n": 85,
+   "sh": 0.467,
    "l": 1.17
   },
   {
    "f": "Platform, DevOps & SRE",
    "a": "Kubernetes",
    "b": "Observability",
-   "n": 80,
-   "sh": 0.4324,
+   "n": 78,
+   "sh": 0.4286,
    "l": 1.13
   },
   {
    "f": "Platform, DevOps & SRE",
    "a": "Kubernetes",
    "b": "Terraform",
-   "n": 79,
-   "sh": 0.427,
-   "l": 1.11
+   "n": 77,
+   "sh": 0.4231,
+   "l": 1.12
   },
   {
    "f": "Platform, DevOps & SRE",
    "a": "AWS",
    "b": "Observability",
-   "n": 78,
-   "sh": 0.4216,
-   "l": 1.04
+   "n": 76,
+   "sh": 0.4176,
+   "l": 1.03
   },
   {
    "f": "Platform, DevOps & SRE",
    "a": "AWS",
    "b": "Python",
-   "n": 78,
-   "sh": 0.4216,
-   "l": 1.07
+   "n": 76,
+   "sh": 0.4176,
+   "l": 1.08
   },
   {
    "f": "Platform, DevOps & SRE",
    "a": "Observability",
    "b": "Terraform",
-   "n": 76,
-   "sh": 0.4108,
-   "l": 1.06
+   "n": 74,
+   "sh": 0.4066,
+   "l": 1.05
   },
   {
    "f": "Platform, DevOps & SRE",
    "a": "Python",
    "b": "Terraform",
-   "n": 74,
-   "sh": 0.4,
+   "n": 72,
+   "sh": 0.3956,
    "l": 1.07
   },
   {
    "f": "Platform, DevOps & SRE",
    "a": "Go",
    "b": "Python",
-   "n": 70,
-   "sh": 0.3784,
+   "n": 68,
+   "sh": 0.3736,
    "l": 1.41
   },
   {
    "f": "Platform, DevOps & SRE",
    "a": "Observability",
    "b": "Python",
-   "n": 69,
-   "sh": 0.373,
+   "n": 67,
+   "sh": 0.3681,
    "l": 1.0
   },
   {
    "f": "Software engineering",
    "a": "Distributed systems",
    "b": "Observability",
-   "n": 348,
-   "sh": 0.1769,
-   "l": 1.38
+   "n": 329,
+   "sh": 0.175,
+   "l": 1.4
   },
   {
    "f": "Software engineering",
    "a": "React",
    "b": "TypeScript",
-   "n": 339,
-   "sh": 0.1723,
-   "l": 2.69
+   "n": 326,
+   "sh": 0.1734,
+   "l": 2.65
   },
   {
    "f": "Software engineering",
    "a": "Go",
    "b": "Python",
-   "n": 329,
-   "sh": 0.1673,
-   "l": 1.55
-  },
-  {
-   "f": "Software engineering",
-   "a": "Distributed systems",
-   "b": "Python",
-   "n": 319,
+   "n": 305,
    "sh": 0.1622,
-   "l": 1.06
+   "l": 1.54
   },
   {
    "f": "Software engineering",
    "a": "Observability",
    "b": "Python",
-   "n": 313,
-   "sh": 0.1591,
+   "n": 301,
+   "sh": 0.1601,
    "l": 1.11
-  },
-  {
-   "f": "Software engineering",
-   "a": "AWS",
-   "b": "Kubernetes",
-   "n": 312,
-   "sh": 0.1586,
-   "l": 2.1
   },
   {
    "f": "Software engineering",
    "a": "Kubernetes",
    "b": "Observability",
-   "n": 312,
-   "sh": 0.1586,
-   "l": 1.69
+   "n": 297,
+   "sh": 0.158,
+   "l": 1.66
+  },
+  {
+   "f": "Software engineering",
+   "a": "Distributed systems",
+   "b": "Python",
+   "n": 295,
+   "sh": 0.1569,
+   "l": 1.07
+  },
+  {
+   "f": "Software engineering",
+   "a": "AWS",
+   "b": "Kubernetes",
+   "n": 295,
+   "sh": 0.1569,
+   "l": 2.18
   },
   {
    "f": "Software engineering",
    "a": "Java",
    "b": "Python",
-   "n": 311,
-   "sh": 0.1581,
-   "l": 1.42
-  },
-  {
-   "f": "Software engineering",
-   "a": "AWS",
-   "b": "Python",
-   "n": 295,
-   "sh": 0.15,
-   "l": 1.31
+   "n": 288,
+   "sh": 0.1532,
+   "l": 1.45
   },
   {
    "f": "Software engineering",
    "a": "Kubernetes",
    "b": "Python",
-   "n": 292,
-   "sh": 0.1484,
+   "n": 277,
+   "sh": 0.1473,
    "l": 1.33
+  },
+  {
+   "f": "Software engineering",
+   "a": "Python",
+   "b": "TypeScript",
+   "n": 271,
+   "sh": 0.1441,
+   "l": 1.3
   }
  ],
  "quality": [
@@ -5578,27 +5548,9 @@
  "weekly": [
   {
    "week": "2026-11-30",
-   "skill": "Power BI",
+   "skill": "ETL/ELT",
    "n_new": 15192,
-   "sh": 0.0049
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "gRPC",
-   "n_new": 15192,
-   "sh": 0.0059
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Swift",
-   "n_new": 15192,
-   "sh": 0.0093
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "BigQuery",
-   "n_new": 15192,
-   "sh": 0.0159
+   "sh": 0.0571
   },
   {
    "week": "2026-11-30",
@@ -5608,81 +5560,39 @@
   },
   {
    "week": "2026-11-30",
-   "skill": "AWS",
+   "skill": "DynamoDB",
    "n_new": 15192,
-   "sh": 0.1257
+   "sh": 0.0053
   },
   {
    "week": "2026-11-30",
-   "skill": "Spark",
+   "skill": "Data governance",
    "n_new": 15192,
-   "sh": 0.0682
+   "sh": 0.025
   },
   {
    "week": "2026-11-30",
-   "skill": "LLMs / GenAI",
+   "skill": "gRPC",
    "n_new": 15192,
-   "sh": 0.2015
+   "sh": 0.0059
   },
   {
    "week": "2026-11-30",
-   "skill": "Figma",
+   "skill": "R",
    "n_new": 15192,
-   "sh": 0.0239
+   "sh": 0.0134
   },
   {
    "week": "2026-11-30",
-   "skill": "MySQL",
+   "skill": "Redshift",
    "n_new": 15192,
-   "sh": 0.0112
+   "sh": 0.0061
   },
   {
    "week": "2026-11-30",
-   "skill": "SQL",
+   "skill": "Dagster",
    "n_new": 15192,
-   "sh": 0.1267
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Git",
-   "n_new": 15192,
-   "sh": 0.0548
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Data modeling",
-   "n_new": 15192,
-   "sh": 0.0413
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "TensorFlow",
-   "n_new": 15192,
-   "sh": 0.0083
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "GCP",
-   "n_new": 15192,
-   "sh": 0.0806
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Databricks",
-   "n_new": 15192,
-   "sh": 0.0483
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Kotlin",
-   "n_new": 15192,
-   "sh": 0.0169
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Linux",
-   "n_new": 15192,
-   "sh": 0.0319
+   "sh": 0.0022
   },
   {
    "week": "2026-11-30",
@@ -5692,45 +5602,39 @@
   },
   {
    "week": "2026-11-30",
-   "skill": "Security (IAM/SOC2)",
+   "skill": "C++",
    "n_new": 15192,
-   "sh": 0.0524
+   "sh": 0.0496
   },
   {
    "week": "2026-11-30",
-   "skill": "Flink",
+   "skill": "Databricks",
    "n_new": 15192,
-   "sh": 0.0063
+   "sh": 0.0483
   },
   {
    "week": "2026-11-30",
-   "skill": "Kinesis",
+   "skill": "SQL",
    "n_new": 15192,
-   "sh": 0.002
+   "sh": 0.1267
   },
   {
    "week": "2026-11-30",
-   "skill": "PHP",
+   "skill": "DuckDB",
    "n_new": 15192,
-   "sh": 0.0027
+   "sh": 0.0009
   },
   {
    "week": "2026-11-30",
-   "skill": "Django/Flask/FastAPI",
+   "skill": "Git",
    "n_new": 15192,
-   "sh": 0.0049
+   "sh": 0.0548
   },
   {
    "week": "2026-11-30",
-   "skill": "Airflow",
+   "skill": "Linux",
    "n_new": 15192,
-   "sh": 0.0136
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "MLOps",
-   "n_new": 15192,
-   "sh": 0.0127
+   "sh": 0.0319
   },
   {
    "week": "2026-11-30",
@@ -5746,9 +5650,243 @@
   },
   {
    "week": "2026-11-30",
+   "skill": "Python",
+   "n_new": 15192,
+   "sh": 0.1998
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "C#",
+   "n_new": 15192,
+   "sh": 0.0141
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Kinesis",
+   "n_new": 15192,
+   "sh": 0.002
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "JavaScript",
+   "n_new": 15192,
+   "sh": 0.0616
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Azure",
+   "n_new": 15192,
+   "sh": 0.0752
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Elasticsearch",
+   "n_new": 15192,
+   "sh": 0.0146
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "MLOps",
+   "n_new": 15192,
+   "sh": 0.0127
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Swift",
+   "n_new": 15192,
+   "sh": 0.0093
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Figma",
+   "n_new": 15192,
+   "sh": 0.0239
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Data modeling",
+   "n_new": 15192,
+   "sh": 0.0413
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Agile/Scrum",
+   "n_new": 15192,
+   "sh": 0.0431
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Airflow",
+   "n_new": 15192,
+   "sh": 0.0136
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Distributed systems",
+   "n_new": 15192,
+   "sh": 0.0914
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Go",
+   "n_new": 15192,
+   "sh": 0.0654
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Kubernetes",
+   "n_new": 15192,
+   "sh": 0.0841
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Cassandra",
+   "n_new": 15192,
+   "sh": 0.005
+  },
+  {
+   "week": "2026-11-30",
    "skill": "scikit-learn",
    "n_new": 15192,
    "sh": 0.0033
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Spring",
+   "n_new": 15192,
+   "sh": 0.0011
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Redis",
+   "n_new": 15192,
+   "sh": 0.0126
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Microservices",
+   "n_new": 15192,
+   "sh": 0.015
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Snowflake",
+   "n_new": 15192,
+   "sh": 0.0545
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Terraform",
+   "n_new": 15192,
+   "sh": 0.0408
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "pandas",
+   "n_new": 15192,
+   "sh": 0.0032
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Salesforce",
+   "n_new": 15192,
+   "sh": 0.1346
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Streaming",
+   "n_new": 15192,
+   "sh": 0.044
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Power BI",
+   "n_new": 15192,
+   "sh": 0.0049
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "BigQuery",
+   "n_new": 15192,
+   "sh": 0.0159
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Spark",
+   "n_new": 15192,
+   "sh": 0.0682
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "LLMs / GenAI",
+   "n_new": 15192,
+   "sh": 0.2015
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "CI/CD",
+   "n_new": 15192,
+   "sh": 0.0671
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "AWS",
+   "n_new": 15192,
+   "sh": 0.1257
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "MySQL",
+   "n_new": 15192,
+   "sh": 0.0112
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "TensorFlow",
+   "n_new": 15192,
+   "sh": 0.0083
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "GCP",
+   "n_new": 15192,
+   "sh": 0.0806
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Kotlin",
+   "n_new": 15192,
+   "sh": 0.0169
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "NumPy",
+   "n_new": 15192,
+   "sh": 0.0014
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Flink",
+   "n_new": 15192,
+   "sh": 0.0063
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Django/Flask/FastAPI",
+   "n_new": 15192,
+   "sh": 0.0049
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Security (IAM/SOC2)",
+   "n_new": 15192,
+   "sh": 0.0524
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "PHP",
+   "n_new": 15192,
+   "sh": 0.0027
   },
   {
    "week": "2026-11-30",
@@ -5764,69 +5902,15 @@
   },
   {
    "week": "2026-11-30",
-   "skill": "React",
-   "n_new": 15192,
-   "sh": 0.0498
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Data governance",
-   "n_new": 15192,
-   "sh": 0.025
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Redis",
-   "n_new": 15192,
-   "sh": 0.0126
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "C++",
-   "n_new": 15192,
-   "sh": 0.0496
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Node.js",
-   "n_new": 15192,
-   "sh": 0.0125
-  },
-  {
-   "week": "2026-11-30",
    "skill": "dbt",
    "n_new": 15192,
    "sh": 0.021
   },
   {
    "week": "2026-11-30",
-   "skill": "Distributed systems",
+   "skill": "React",
    "n_new": 15192,
-   "sh": 0.0914
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Delta Lake / Iceberg",
-   "n_new": 15192,
-   "sh": 0.038
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "MongoDB",
-   "n_new": 15192,
-   "sh": 0.0142
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Kubernetes",
-   "n_new": 15192,
-   "sh": 0.0841
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Python",
-   "n_new": 15192,
-   "sh": 0.1998
+   "sh": 0.0498
   },
   {
    "week": "2026-11-30",
@@ -5836,21 +5920,15 @@
   },
   {
    "week": "2026-11-30",
-   "skill": "Microservices",
+   "skill": "Observability",
    "n_new": 15192,
-   "sh": 0.015
+   "sh": 0.1286
   },
   {
    "week": "2026-11-30",
    "skill": "Kafka",
    "n_new": 15192,
    "sh": 0.0221
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "REST APIs",
-   "n_new": 15192,
-   "sh": 0.018
   },
   {
    "week": "2026-11-30",
@@ -5866,39 +5944,15 @@
   },
   {
    "week": "2026-11-30",
-   "skill": "Ruby",
+   "skill": "Node.js",
    "n_new": 15192,
-   "sh": 0.0254
+   "sh": 0.0125
   },
   {
    "week": "2026-11-30",
-   "skill": "Go",
+   "skill": "Delta Lake / Iceberg",
    "n_new": 15192,
-   "sh": 0.0654
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "RAG / vector search",
-   "n_new": 15192,
-   "sh": 0.0388
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Cassandra",
-   "n_new": 15192,
-   "sh": 0.005
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Observability",
-   "n_new": 15192,
-   "sh": 0.1286
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Statistics",
-   "n_new": 15192,
-   "sh": 0.0504
+   "sh": 0.038
   },
   {
    "week": "2026-11-30",
@@ -5908,9 +5962,9 @@
   },
   {
    "week": "2026-11-30",
-   "skill": "Spring",
+   "skill": "Statistics",
    "n_new": 15192,
-   "sh": 0.0011
+   "sh": 0.0504
   },
   {
    "week": "2026-11-30",
@@ -5926,51 +5980,15 @@
   },
   {
    "week": "2026-11-30",
-   "skill": "DuckDB",
-   "n_new": 15192,
-   "sh": 0.0009
-  },
-  {
-   "week": "2026-11-30",
    "skill": "Tableau",
    "n_new": 15192,
    "sh": 0.0182
   },
   {
    "week": "2026-11-30",
-   "skill": "NumPy",
+   "skill": "MongoDB",
    "n_new": 15192,
-   "sh": 0.0014
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Elasticsearch",
-   "n_new": 15192,
-   "sh": 0.0146
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "R",
-   "n_new": 15192,
-   "sh": 0.0134
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "C#",
-   "n_new": 15192,
-   "sh": 0.0141
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Looker",
-   "n_new": 15192,
-   "sh": 0.018
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Agile/Scrum",
-   "n_new": 15192,
-   "sh": 0.0431
+   "sh": 0.0142
   },
   {
    "week": "2026-11-30",
@@ -5980,9 +5998,21 @@
   },
   {
    "week": "2026-11-30",
-   "skill": "Snowflake",
+   "skill": "REST APIs",
    "n_new": 15192,
-   "sh": 0.0545
+   "sh": 0.018
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Ruby",
+   "n_new": 15192,
+   "sh": 0.0254
+  },
+  {
+   "week": "2026-11-30",
+   "skill": "Looker",
+   "n_new": 15192,
+   "sh": 0.018
   },
   {
    "week": "2026-11-30",
@@ -5992,33 +6022,9 @@
   },
   {
    "week": "2026-11-30",
-   "skill": "Redshift",
+   "skill": "RAG / vector search",
    "n_new": 15192,
-   "sh": 0.0061
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Terraform",
-   "n_new": 15192,
-   "sh": 0.0408
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Excel",
-   "n_new": 15192,
-   "sh": 0.0799
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "DynamoDB",
-   "n_new": 15192,
-   "sh": 0.0053
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "JavaScript",
-   "n_new": 15192,
-   "sh": 0.0616
+   "sh": 0.0388
   },
   {
    "week": "2026-11-30",
@@ -6028,9 +6034,9 @@
   },
   {
    "week": "2026-11-30",
-   "skill": "Streaming",
+   "skill": "Excel",
    "n_new": 15192,
-   "sh": 0.044
+   "sh": 0.0799
   },
   {
    "week": "2026-11-30",
@@ -6045,48 +6051,6 @@
    "sh": 0.0213
   },
   {
-   "week": "2026-11-30",
-   "skill": "Azure",
-   "n_new": 15192,
-   "sh": 0.0752
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Dagster",
-   "n_new": 15192,
-   "sh": 0.0022
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "pandas",
-   "n_new": 15192,
-   "sh": 0.0032
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "ETL/ELT",
-   "n_new": 15192,
-   "sh": 0.0571
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "Salesforce",
-   "n_new": 15192,
-   "sh": 0.1346
-  },
-  {
-   "week": "2026-11-30",
-   "skill": "CI/CD",
-   "n_new": 15192,
-   "sh": 0.0671
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Figma",
-   "n_new": 1387,
-   "sh": 0.0216
-  },
-  {
    "week": "2026-12-07",
    "skill": "Power BI",
    "n_new": 1387,
@@ -6094,9 +6058,15 @@
   },
   {
    "week": "2026-12-07",
-   "skill": "LLMs / GenAI",
+   "skill": "Databricks",
    "n_new": 1387,
-   "sh": 0.2293
+   "sh": 0.031
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Data governance",
+   "n_new": 1387,
+   "sh": 0.0245
   },
   {
    "week": "2026-12-07",
@@ -6106,9 +6076,51 @@
   },
   {
    "week": "2026-12-07",
+   "skill": "LLMs / GenAI",
+   "n_new": 1387,
+   "sh": 0.2293
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Airflow",
+   "n_new": 1387,
+   "sh": 0.018
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Java",
+   "n_new": 1387,
+   "sh": 0.0577
+  },
+  {
+   "week": "2026-12-07",
    "skill": "Cassandra",
    "n_new": 1387,
    "sh": 0.0014
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "PyTorch",
+   "n_new": 1387,
+   "sh": 0.0094
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Node.js",
+   "n_new": 1387,
+   "sh": 0.0108
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "dbt",
+   "n_new": 1387,
+   "sh": 0.0216
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Distributed systems",
+   "n_new": 1387,
+   "sh": 0.0721
   },
   {
    "week": "2026-12-07",
@@ -6118,9 +6130,9 @@
   },
   {
    "week": "2026-12-07",
-   "skill": "TypeScript",
+   "skill": "pandas",
    "n_new": 1387,
-   "sh": 0.0303
+   "sh": 0.0029
   },
   {
    "week": "2026-12-07",
@@ -6130,9 +6142,69 @@
   },
   {
    "week": "2026-12-07",
+   "skill": "Elasticsearch",
+   "n_new": 1387,
+   "sh": 0.0137
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Rust",
+   "n_new": 1387,
+   "sh": 0.0137
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "SAP",
+   "n_new": 1387,
+   "sh": 0.0123
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Kafka",
+   "n_new": 1387,
+   "sh": 0.0389
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Bash/Shell",
+   "n_new": 1387,
+   "sh": 0.013
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Snowflake",
+   "n_new": 1387,
+   "sh": 0.0699
+  },
+  {
+   "week": "2026-12-07",
    "skill": "Linux",
    "n_new": 1387,
    "sh": 0.0166
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Ruby",
+   "n_new": 1387,
+   "sh": 0.0238
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Redis",
+   "n_new": 1387,
+   "sh": 0.0058
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "React",
+   "n_new": 1387,
+   "sh": 0.0202
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "AWS",
+   "n_new": 1387,
+   "sh": 0.1276
   },
   {
    "week": "2026-12-07",
@@ -6142,7 +6214,7 @@
   },
   {
    "week": "2026-12-07",
-   "skill": "React",
+   "skill": "REST APIs",
    "n_new": 1387,
    "sh": 0.0202
   },
@@ -6154,15 +6226,21 @@
   },
   {
    "week": "2026-12-07",
-   "skill": "Git",
+   "skill": "Vue",
    "n_new": 1387,
-   "sh": 0.0541
+   "sh": 0.0014
   },
   {
    "week": "2026-12-07",
-   "skill": "scikit-learn",
+   "skill": "ETL/ELT",
    "n_new": 1387,
-   "sh": 0.0043
+   "sh": 0.0526
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "SQL",
+   "n_new": 1387,
+   "sh": 0.1291
   },
   {
    "week": "2026-12-07",
@@ -6178,9 +6256,27 @@
   },
   {
    "week": "2026-12-07",
-   "skill": "Microservices",
+   "skill": "Git",
    "n_new": 1387,
-   "sh": 0.0339
+   "sh": 0.0541
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Agile/Scrum",
+   "n_new": 1387,
+   "sh": 0.0418
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Docker",
+   "n_new": 1387,
+   "sh": 0.044
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Kinesis",
+   "n_new": 1387,
+   "sh": 0.0036
   },
   {
    "week": "2026-12-07",
@@ -6190,9 +6286,27 @@
   },
   {
    "week": "2026-12-07",
+   "skill": "R",
+   "n_new": 1387,
+   "sh": 0.0108
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Spring",
+   "n_new": 1387,
+   "sh": 0.0007
+  },
+  {
+   "week": "2026-12-07",
    "skill": "Dagster",
    "n_new": 1387,
    "sh": 0.0007
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Jira",
+   "n_new": 1387,
+   "sh": 0.0267
   },
   {
    "week": "2026-12-07",
@@ -6208,39 +6322,39 @@
   },
   {
    "week": "2026-12-07",
-   "skill": "Kafka",
+   "skill": "Figma",
    "n_new": 1387,
-   "sh": 0.0389
+   "sh": 0.0216
   },
   {
    "week": "2026-12-07",
-   "skill": "Vue",
+   "skill": "scikit-learn",
    "n_new": 1387,
-   "sh": 0.0014
+   "sh": 0.0043
   },
   {
    "week": "2026-12-07",
-   "skill": "Ruby",
+   "skill": "TypeScript",
    "n_new": 1387,
-   "sh": 0.0238
+   "sh": 0.0303
   },
   {
    "week": "2026-12-07",
-   "skill": "Go",
+   "skill": "Microservices",
    "n_new": 1387,
-   "sh": 0.0584
+   "sh": 0.0339
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Tableau",
+   "n_new": 1387,
+   "sh": 0.0216
   },
   {
    "week": "2026-12-07",
    "skill": "BigQuery",
    "n_new": 1387,
    "sh": 0.0137
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Observability",
-   "n_new": 1387,
-   "sh": 0.1161
   },
   {
    "week": "2026-12-07",
@@ -6256,177 +6370,15 @@
   },
   {
    "week": "2026-12-07",
-   "skill": "Kubernetes",
+   "skill": "Go",
    "n_new": 1387,
-   "sh": 0.0685
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "GCP",
-   "n_new": 1387,
-   "sh": 0.0793
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "PHP",
-   "n_new": 1387,
-   "sh": 0.0022
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Data quality",
-   "n_new": 1387,
-   "sh": 0.0324
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "MongoDB",
-   "n_new": 1387,
-   "sh": 0.0252
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "CI/CD",
-   "n_new": 1387,
-   "sh": 0.0519
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "C++",
-   "n_new": 1387,
-   "sh": 0.031
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Python",
-   "n_new": 1387,
-   "sh": 0.1572
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Security (IAM/SOC2)",
-   "n_new": 1387,
-   "sh": 0.0497
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Terraform",
-   "n_new": 1387,
-   "sh": 0.0353
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "gRPC",
-   "n_new": 1387,
-   "sh": 0.0072
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "DuckDB",
-   "n_new": 1387,
-   "sh": 0.0036
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "JavaScript",
-   "n_new": 1387,
-   "sh": 0.0411
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Databricks",
-   "n_new": 1387,
-   "sh": 0.031
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Airflow",
-   "n_new": 1387,
-   "sh": 0.018
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Distributed systems",
-   "n_new": 1387,
-   "sh": 0.0721
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Elasticsearch",
-   "n_new": 1387,
-   "sh": 0.0137
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Rust",
-   "n_new": 1387,
-   "sh": 0.0137
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Bash/Shell",
-   "n_new": 1387,
-   "sh": 0.013
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Redis",
-   "n_new": 1387,
-   "sh": 0.0058
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "ETL/ELT",
-   "n_new": 1387,
-   "sh": 0.0526
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "R",
-   "n_new": 1387,
-   "sh": 0.0108
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Kinesis",
-   "n_new": 1387,
-   "sh": 0.0036
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Jira",
-   "n_new": 1387,
-   "sh": 0.0267
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Streaming",
-   "n_new": 1387,
-   "sh": 0.0425
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Tableau",
-   "n_new": 1387,
-   "sh": 0.0216
+   "sh": 0.0584
   },
   {
    "week": "2026-12-07",
    "skill": "C#",
    "n_new": 1387,
    "sh": 0.0166
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Django/Flask/FastAPI",
-   "n_new": 1387,
-   "sh": 0.0029
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "RAG / vector search",
-   "n_new": 1387,
-   "sh": 0.0469
   },
   {
    "week": "2026-12-07",
@@ -6442,6 +6394,18 @@
   },
   {
    "week": "2026-12-07",
+   "skill": "Spark",
+   "n_new": 1387,
+   "sh": 0.0519
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Observability",
+   "n_new": 1387,
+   "sh": 0.1161
+  },
+  {
+   "week": "2026-12-07",
    "skill": "Kotlin",
    "n_new": 1387,
    "sh": 0.013
@@ -6454,57 +6418,9 @@
   },
   {
    "week": "2026-12-07",
-   "skill": "Spring",
-   "n_new": 1387,
-   "sh": 0.0007
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Agile/Scrum",
-   "n_new": 1387,
-   "sh": 0.0418
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Data governance",
-   "n_new": 1387,
-   "sh": 0.0245
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Snowflake",
-   "n_new": 1387,
-   "sh": 0.0699
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "SAP",
-   "n_new": 1387,
-   "sh": 0.0123
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "pandas",
+   "skill": "Django/Flask/FastAPI",
    "n_new": 1387,
    "sh": 0.0029
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "SQL",
-   "n_new": 1387,
-   "sh": 0.1291
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Docker",
-   "n_new": 1387,
-   "sh": 0.044
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "Spark",
-   "n_new": 1387,
-   "sh": 0.0519
   },
   {
    "week": "2026-12-07",
@@ -6514,27 +6430,45 @@
   },
   {
    "week": "2026-12-07",
-   "skill": "PostgreSQL",
+   "skill": "Kubernetes",
    "n_new": 1387,
-   "sh": 0.0209
+   "sh": 0.0685
   },
   {
    "week": "2026-12-07",
-   "skill": "MLOps",
+   "skill": "GCP",
    "n_new": 1387,
-   "sh": 0.0151
+   "sh": 0.0793
   },
   {
    "week": "2026-12-07",
-   "skill": "Java",
+   "skill": "Data quality",
    "n_new": 1387,
-   "sh": 0.0577
+   "sh": 0.0324
   },
   {
    "week": "2026-12-07",
-   "skill": "PyTorch",
+   "skill": "MongoDB",
    "n_new": 1387,
-   "sh": 0.0094
+   "sh": 0.0252
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "C++",
+   "n_new": 1387,
+   "sh": 0.031
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "CI/CD",
+   "n_new": 1387,
+   "sh": 0.0519
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "PHP",
+   "n_new": 1387,
+   "sh": 0.0022
   },
   {
    "week": "2026-12-07",
@@ -6544,15 +6478,9 @@
   },
   {
    "week": "2026-12-07",
-   "skill": "dbt",
+   "skill": "PostgreSQL",
    "n_new": 1387,
-   "sh": 0.0216
-  },
-  {
-   "week": "2026-12-07",
-   "skill": "REST APIs",
-   "n_new": 1387,
-   "sh": 0.0202
+   "sh": 0.0209
   },
   {
    "week": "2026-12-07",
@@ -6562,15 +6490,27 @@
   },
   {
    "week": "2026-12-07",
-   "skill": "Node.js",
+   "skill": "MLOps",
    "n_new": 1387,
-   "sh": 0.0108
+   "sh": 0.0151
   },
   {
    "week": "2026-12-07",
-   "skill": "AWS",
+   "skill": "Security (IAM/SOC2)",
    "n_new": 1387,
-   "sh": 0.1276
+   "sh": 0.0497
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Python",
+   "n_new": 1387,
+   "sh": 0.1572
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "DuckDB",
+   "n_new": 1387,
+   "sh": 0.0036
   },
   {
    "week": "2026-12-07",
@@ -6579,10 +6519,40 @@
    "sh": 0.0065
   },
   {
+   "week": "2026-12-07",
+   "skill": "Terraform",
+   "n_new": 1387,
+   "sh": 0.0353
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "RAG / vector search",
+   "n_new": 1387,
+   "sh": 0.0469
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "gRPC",
+   "n_new": 1387,
+   "sh": 0.0072
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "Streaming",
+   "n_new": 1387,
+   "sh": 0.0425
+  },
+  {
+   "week": "2026-12-07",
+   "skill": "JavaScript",
+   "n_new": 1387,
+   "sh": 0.0411
+  },
+  {
    "week": "2026-12-14",
-   "skill": "MongoDB",
+   "skill": "React",
    "n_new": 1405,
-   "sh": 0.0093
+   "sh": 0.0263
   },
   {
    "week": "2026-12-14",
@@ -6709,12 +6679,6 @@
    "skill": "Azure",
    "n_new": 1405,
    "sh": 0.052
-  },
-  {
-   "week": "2026-12-14",
-   "skill": "React",
-   "n_new": 1405,
-   "sh": 0.0263
   },
   {
    "week": "2026-12-14",
@@ -7083,10 +7047,16 @@
    "sh": 0.0178
   },
   {
+   "week": "2026-12-14",
+   "skill": "MongoDB",
+   "n_new": 1405,
+   "sh": 0.0093
+  },
+  {
    "week": "2026-12-21",
-   "skill": "Swift",
+   "skill": "TypeScript",
    "n_new": 745,
-   "sh": 0.0107
+   "sh": 0.0255
   },
   {
    "week": "2026-12-21",
@@ -7096,33 +7066,15 @@
   },
   {
    "week": "2026-12-21",
-   "skill": "C#",
+   "skill": "C++",
    "n_new": 745,
    "sh": 0.0134
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "Kafka",
-   "n_new": 745,
-   "sh": 0.0121
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "Delta Lake / Iceberg",
-   "n_new": 745,
-   "sh": 0.0121
   },
   {
    "week": "2026-12-21",
    "skill": "JavaScript",
    "n_new": 745,
    "sh": 0.055
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "Scala",
-   "n_new": 745,
-   "sh": 0.0067
   },
   {
    "week": "2026-12-21",
@@ -7156,15 +7108,45 @@
   },
   {
    "week": "2026-12-21",
-   "skill": "Kotlin",
+   "skill": "Streaming",
+   "n_new": 745,
+   "sh": 0.0242
+  },
+  {
+   "week": "2026-12-21",
+   "skill": "Node.js",
+   "n_new": 745,
+   "sh": 0.0027
+  },
+  {
+   "week": "2026-12-21",
+   "skill": "Flink",
+   "n_new": 745,
+   "sh": 0.0013
+  },
+  {
+   "week": "2026-12-21",
+   "skill": "Ruby",
    "n_new": 745,
    "sh": 0.0188
   },
   {
    "week": "2026-12-21",
-   "skill": "TypeScript",
+   "skill": "REST APIs",
    "n_new": 745,
-   "sh": 0.0255
+   "sh": 0.0148
+  },
+  {
+   "week": "2026-12-21",
+   "skill": "Microservices",
+   "n_new": 745,
+   "sh": 0.004
+  },
+  {
+   "week": "2026-12-21",
+   "skill": "dbt",
+   "n_new": 745,
+   "sh": 0.0322
   },
   {
    "week": "2026-12-21",
@@ -7174,9 +7156,9 @@
   },
   {
    "week": "2026-12-21",
-   "skill": "Java",
+   "skill": "Rust",
    "n_new": 745,
-   "sh": 0.0188
+   "sh": 0.0067
   },
   {
    "week": "2026-12-21",
@@ -7189,42 +7171,6 @@
    "skill": "Data quality",
    "n_new": 745,
    "sh": 0.0349
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "Streaming",
-   "n_new": 745,
-   "sh": 0.0242
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "GraphQL",
-   "n_new": 745,
-   "sh": 0.0054
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "Node.js",
-   "n_new": 745,
-   "sh": 0.0027
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "Git",
-   "n_new": 745,
-   "sh": 0.0537
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "dbt",
-   "n_new": 745,
-   "sh": 0.0322
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "Ruby",
-   "n_new": 745,
-   "sh": 0.0188
   },
   {
    "week": "2026-12-21",
@@ -7246,27 +7192,21 @@
   },
   {
    "week": "2026-12-21",
-   "skill": "Elasticsearch",
-   "n_new": 745,
-   "sh": 0.0107
-  },
-  {
-   "week": "2026-12-21",
    "skill": "Distributed systems",
    "n_new": 745,
    "sh": 0.0322
   },
   {
    "week": "2026-12-21",
-   "skill": "REST APIs",
-   "n_new": 745,
-   "sh": 0.0148
-  },
-  {
-   "week": "2026-12-21",
    "skill": "Snowflake",
    "n_new": 745,
    "sh": 0.0389
+  },
+  {
+   "week": "2026-12-21",
+   "skill": "Elasticsearch",
+   "n_new": 745,
+   "sh": 0.0107
   },
   {
    "week": "2026-12-21",
@@ -7294,21 +7234,15 @@
   },
   {
    "week": "2026-12-21",
-   "skill": "Airflow",
-   "n_new": 745,
-   "sh": 0.0121
-  },
-  {
-   "week": "2026-12-21",
    "skill": "ClickHouse",
    "n_new": 745,
    "sh": 0.0174
   },
   {
    "week": "2026-12-21",
-   "skill": "Rust",
+   "skill": "Airflow",
    "n_new": 745,
-   "sh": 0.0067
+   "sh": 0.0121
   },
   {
    "week": "2026-12-21",
@@ -7324,13 +7258,7 @@
   },
   {
    "week": "2026-12-21",
-   "skill": "Microservices",
-   "n_new": 745,
-   "sh": 0.004
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "Spring",
+   "skill": "Redis",
    "n_new": 745,
    "sh": 0.0013
   },
@@ -7342,7 +7270,7 @@
   },
   {
    "week": "2026-12-21",
-   "skill": "Flink",
+   "skill": "Spring",
    "n_new": 745,
    "sh": 0.0013
   },
@@ -7354,13 +7282,7 @@
   },
   {
    "week": "2026-12-21",
-   "skill": "MLOps",
-   "n_new": 745,
-   "sh": 0.0027
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "Redis",
+   "skill": "Django/Flask/FastAPI",
    "n_new": 745,
    "sh": 0.0013
   },
@@ -7372,15 +7294,45 @@
   },
   {
    "week": "2026-12-21",
+   "skill": "Power BI",
+   "n_new": 745,
+   "sh": 0.0054
+  },
+  {
+   "week": "2026-12-21",
+   "skill": "NumPy",
+   "n_new": 745,
+   "sh": 0.0013
+  },
+  {
+   "week": "2026-12-21",
+   "skill": "MLOps",
+   "n_new": 745,
+   "sh": 0.0027
+  },
+  {
+   "week": "2026-12-21",
+   "skill": "React",
+   "n_new": 745,
+   "sh": 0.0215
+  },
+  {
+   "week": "2026-12-21",
+   "skill": "MongoDB",
+   "n_new": 745,
+   "sh": 0.004
+  },
+  {
+   "week": "2026-12-21",
    "skill": "Go",
    "n_new": 745,
    "sh": 0.0362
   },
   {
    "week": "2026-12-21",
-   "skill": "Power BI",
+   "skill": "AWS",
    "n_new": 745,
-   "sh": 0.0054
+   "sh": 0.0711
   },
   {
    "week": "2026-12-21",
@@ -7396,33 +7348,27 @@
   },
   {
    "week": "2026-12-21",
-   "skill": "React",
-   "n_new": 745,
-   "sh": 0.0215
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "Django/Flask/FastAPI",
-   "n_new": 745,
-   "sh": 0.0013
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "MongoDB",
-   "n_new": 745,
-   "sh": 0.004
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "AWS",
-   "n_new": 745,
-   "sh": 0.0711
-  },
-  {
-   "week": "2026-12-21",
    "skill": "Dagster",
    "n_new": 745,
    "sh": 0.0027
+  },
+  {
+   "week": "2026-12-21",
+   "skill": "ETL/ELT",
+   "n_new": 745,
+   "sh": 0.0497
+  },
+  {
+   "week": "2026-12-21",
+   "skill": "Kafka",
+   "n_new": 745,
+   "sh": 0.0121
+  },
+  {
+   "week": "2026-12-21",
+   "skill": "Scala",
+   "n_new": 745,
+   "sh": 0.0067
   },
   {
    "week": "2026-12-21",
@@ -7438,6 +7384,18 @@
   },
   {
    "week": "2026-12-21",
+   "skill": "Observability",
+   "n_new": 745,
+   "sh": 0.0765
+  },
+  {
+   "week": "2026-12-21",
+   "skill": "Java",
+   "n_new": 745,
+   "sh": 0.0188
+  },
+  {
+   "week": "2026-12-21",
    "skill": "Linux",
    "n_new": 745,
    "sh": 0.0174
@@ -7453,18 +7411,6 @@
    "skill": "Tableau",
    "n_new": 745,
    "sh": 0.0201
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "Databricks",
-   "n_new": 745,
-   "sh": 0.0242
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "Angular",
-   "n_new": 745,
-   "sh": 0.0027
   },
   {
    "week": "2026-12-21",
@@ -7474,21 +7420,21 @@
   },
   {
    "week": "2026-12-21",
+   "skill": "Databricks",
+   "n_new": 745,
+   "sh": 0.0242
+  },
+  {
+   "week": "2026-12-21",
    "skill": "BigQuery",
    "n_new": 745,
    "sh": 0.0121
   },
   {
    "week": "2026-12-21",
-   "skill": "NumPy",
+   "skill": "Angular",
    "n_new": 745,
-   "sh": 0.0013
-  },
-  {
-   "week": "2026-12-21",
-   "skill": "Redshift",
-   "n_new": 745,
-   "sh": 0.004
+   "sh": 0.0027
   },
   {
    "week": "2026-12-21",
@@ -7504,15 +7450,21 @@
   },
   {
    "week": "2026-12-21",
+   "skill": "Redshift",
+   "n_new": 745,
+   "sh": 0.004
+  },
+  {
+   "week": "2026-12-21",
    "skill": "RAG / vector search",
    "n_new": 745,
    "sh": 0.0107
   },
   {
    "week": "2026-12-21",
-   "skill": "ETL/ELT",
+   "skill": "Git",
    "n_new": 745,
-   "sh": 0.0497
+   "sh": 0.0537
   },
   {
    "week": "2026-12-21",
@@ -7522,9 +7474,9 @@
   },
   {
    "week": "2026-12-21",
-   "skill": "Observability",
+   "skill": "Kotlin",
    "n_new": 745,
-   "sh": 0.0765
+   "sh": 0.0188
   },
   {
    "week": "2026-12-21",
@@ -7534,9 +7486,9 @@
   },
   {
    "week": "2026-12-21",
-   "skill": "C++",
+   "skill": "GraphQL",
    "n_new": 745,
-   "sh": 0.0134
+   "sh": 0.0054
   },
   {
    "week": "2026-12-21",
@@ -7545,443 +7497,461 @@
    "sh": 0.0174
   },
   {
-   "week": "2026-12-28",
-   "skill": "Agile/Scrum",
-   "n_new": 302,
-   "sh": 0.0464
+   "week": "2026-12-21",
+   "skill": "Swift",
+   "n_new": 745,
+   "sh": 0.0107
   },
   {
-   "week": "2026-12-28",
-   "skill": "CI/CD",
-   "n_new": 302,
-   "sh": 0.053
+   "week": "2026-12-21",
+   "skill": "Delta Lake / Iceberg",
+   "n_new": 745,
+   "sh": 0.0121
   },
   {
-   "week": "2026-12-28",
-   "skill": "PostgreSQL",
-   "n_new": 302,
-   "sh": 0.0232
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "A/B testing",
-   "n_new": 302,
-   "sh": 0.0232
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Statistics",
-   "n_new": 302,
-   "sh": 0.0232
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Tableau",
-   "n_new": 302,
-   "sh": 0.0232
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Spark",
-   "n_new": 302,
-   "sh": 0.043
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "BigQuery",
-   "n_new": 302,
-   "sh": 0.0099
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "R",
-   "n_new": 302,
-   "sh": 0.0166
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Power BI",
-   "n_new": 302,
-   "sh": 0.0099
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Redis",
-   "n_new": 302,
-   "sh": 0.0132
-  },
-  {
-   "week": "2026-12-28",
+   "week": "2026-12-21",
    "skill": "C#",
-   "n_new": 302,
-   "sh": 0.0099
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "JavaScript",
-   "n_new": 302,
-   "sh": 0.1093
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "DynamoDB",
-   "n_new": 302,
-   "sh": 0.0066
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "SQL",
-   "n_new": 302,
-   "sh": 0.0795
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Kafka",
-   "n_new": 302,
-   "sh": 0.0132
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "TensorFlow",
-   "n_new": 302,
-   "sh": 0.0066
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Figma",
-   "n_new": 302,
-   "sh": 0.0033
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Observability",
-   "n_new": 302,
-   "sh": 0.0728
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "TypeScript",
-   "n_new": 302,
-   "sh": 0.0497
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Data modeling",
-   "n_new": 302,
-   "sh": 0.0166
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Looker",
-   "n_new": 302,
-   "sh": 0.0099
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Rust",
-   "n_new": 302,
-   "sh": 0.0099
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Airflow",
-   "n_new": 302,
-   "sh": 0.0099
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Azure",
-   "n_new": 302,
-   "sh": 0.0232
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "RAG / vector search",
-   "n_new": 302,
-   "sh": 0.0132
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Machine learning",
-   "n_new": 302,
-   "sh": 0.1258
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Python",
-   "n_new": 302,
-   "sh": 0.1523
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "ETL/ELT",
-   "n_new": 302,
-   "sh": 0.0199
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Distributed systems",
-   "n_new": 302,
-   "sh": 0.0331
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "React",
-   "n_new": 302,
-   "sh": 0.0464
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Flink",
-   "n_new": 302,
-   "sh": 0.0066
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "SAP",
-   "n_new": 302,
-   "sh": 0.0132
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Vue",
-   "n_new": 302,
-   "sh": 0.0298
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Scala",
-   "n_new": 302,
-   "sh": 0.0066
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Ruby",
-   "n_new": 302,
-   "sh": 0.0232
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Excel",
-   "n_new": 302,
-   "sh": 0.0927
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Node.js",
-   "n_new": 302,
-   "sh": 0.0166
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Databricks",
-   "n_new": 302,
-   "sh": 0.0199
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Security (IAM/SOC2)",
-   "n_new": 302,
-   "sh": 0.053
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Elasticsearch",
-   "n_new": 302,
-   "sh": 0.0066
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Data quality",
-   "n_new": 302,
-   "sh": 0.0033
+   "n_new": 745,
+   "sh": 0.0134
   },
   {
    "week": "2026-12-28",
    "skill": "Kubernetes",
-   "n_new": 302,
-   "sh": 0.0364
+   "n_new": 354,
+   "sh": 0.0339
   },
   {
    "week": "2026-12-28",
-   "skill": "Data governance",
-   "n_new": 302,
-   "sh": 0.0066
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "MLOps",
-   "n_new": 302,
-   "sh": 0.0033
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Bash/Shell",
-   "n_new": 302,
-   "sh": 0.0066
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "pandas",
-   "n_new": 302,
-   "sh": 0.0033
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Swift",
-   "n_new": 302,
-   "sh": 0.0033
+   "skill": "Data modeling",
+   "n_new": 354,
+   "sh": 0.0169
   },
   {
    "week": "2026-12-28",
    "skill": "Java",
-   "n_new": 302,
-   "sh": 0.0232
+   "n_new": 354,
+   "sh": 0.0254
   },
   {
    "week": "2026-12-28",
-   "skill": "Salesforce",
-   "n_new": 302,
-   "sh": 0.149
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "REST APIs",
-   "n_new": 302,
-   "sh": 0.0132
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Dagster",
-   "n_new": 302,
-   "sh": 0.0033
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "AWS",
-   "n_new": 302,
-   "sh": 0.0596
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Linux",
-   "n_new": 302,
-   "sh": 0.0331
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "MySQL",
-   "n_new": 302,
-   "sh": 0.0132
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "LLMs / GenAI",
-   "n_new": 302,
-   "sh": 0.1192
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "dbt",
-   "n_new": 302,
-   "sh": 0.0033
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "GCP",
-   "n_new": 302,
-   "sh": 0.0232
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Jira",
-   "n_new": 302,
-   "sh": 0.0199
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Go",
-   "n_new": 302,
-   "sh": 0.043
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Delta Lake / Iceberg",
-   "n_new": 302,
-   "sh": 0.0099
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Terraform",
-   "n_new": 302,
-   "sh": 0.0166
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Docker",
-   "n_new": 302,
-   "sh": 0.0232
-  },
-  {
-   "week": "2026-12-28",
-   "skill": "Microservices",
-   "n_new": 302,
-   "sh": 0.0166
+   "skill": "Scala",
+   "n_new": 354,
+   "sh": 0.0056
   },
   {
    "week": "2026-12-28",
    "skill": "Angular",
-   "n_new": 302,
-   "sh": 0.0298
+   "n_new": 354,
+   "sh": 0.0254
   },
   {
    "week": "2026-12-28",
-   "skill": "Streaming",
-   "n_new": 302,
-   "sh": 0.0166
+   "skill": "Dagster",
+   "n_new": 354,
+   "sh": 0.0028
   },
   {
    "week": "2026-12-28",
-   "skill": "C++",
-   "n_new": 302,
-   "sh": 0.0199
+   "skill": "Statistics",
+   "n_new": 354,
+   "sh": 0.0226
   },
   {
    "week": "2026-12-28",
-   "skill": "PyTorch",
-   "n_new": 302,
-   "sh": 0.0066
+   "skill": "Machine learning",
+   "n_new": 354,
+   "sh": 0.113
   },
   {
    "week": "2026-12-28",
    "skill": "ClickHouse",
-   "n_new": 302,
-   "sh": 0.0099
+   "n_new": 354,
+   "sh": 0.0085
   },
   {
    "week": "2026-12-28",
-   "skill": "MongoDB",
-   "n_new": 302,
-   "sh": 0.0066
+   "skill": "Salesforce",
+   "n_new": 354,
+   "sh": 0.1582
   },
   {
    "week": "2026-12-28",
-   "skill": "Snowflake",
-   "n_new": 302,
-   "sh": 0.0331
+   "skill": "pandas",
+   "n_new": 354,
+   "sh": 0.0028
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Ruby",
+   "n_new": 354,
+   "sh": 0.0198
   },
   {
    "week": "2026-12-28",
    "skill": "Git",
-   "n_new": 302,
-   "sh": 0.0298
+   "n_new": 354,
+   "sh": 0.0254
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "BigQuery",
+   "n_new": 354,
+   "sh": 0.0085
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "C++",
+   "n_new": 354,
+   "sh": 0.0198
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "A/B testing",
+   "n_new": 354,
+   "sh": 0.0198
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Swift",
+   "n_new": 354,
+   "sh": 0.0028
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "PostgreSQL",
+   "n_new": 354,
+   "sh": 0.0198
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Snowflake",
+   "n_new": 354,
+   "sh": 0.0282
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "ETL/ELT",
+   "n_new": 354,
+   "sh": 0.0254
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "RAG / vector search",
+   "n_new": 354,
+   "sh": 0.0113
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Tableau",
+   "n_new": 354,
+   "sh": 0.0226
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "JavaScript",
+   "n_new": 354,
+   "sh": 0.096
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Security (IAM/SOC2)",
+   "n_new": 354,
+   "sh": 0.0508
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "REST APIs",
+   "n_new": 354,
+   "sh": 0.0198
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Airflow",
+   "n_new": 354,
+   "sh": 0.0085
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Docker",
+   "n_new": 354,
+   "sh": 0.0198
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "SAP",
+   "n_new": 354,
+   "sh": 0.0113
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Terraform",
+   "n_new": 354,
+   "sh": 0.0169
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Observability",
+   "n_new": 354,
+   "sh": 0.0678
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Data governance",
+   "n_new": 354,
+   "sh": 0.0056
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Data quality",
+   "n_new": 354,
+   "sh": 0.0056
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Delta Lake / Iceberg",
+   "n_new": 354,
+   "sh": 0.0113
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Rust",
+   "n_new": 354,
+   "sh": 0.0085
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Bash/Shell",
+   "n_new": 354,
+   "sh": 0.0085
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "dbt",
+   "n_new": 354,
+   "sh": 0.0028
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Redis",
+   "n_new": 354,
+   "sh": 0.0113
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Flink",
+   "n_new": 354,
+   "sh": 0.0056
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Linux",
+   "n_new": 354,
+   "sh": 0.0282
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "C#",
+   "n_new": 354,
+   "sh": 0.0085
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Vue",
+   "n_new": 354,
+   "sh": 0.0254
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "AWS",
+   "n_new": 354,
+   "sh": 0.0565
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Spark",
+   "n_new": 354,
+   "sh": 0.0395
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "PyTorch",
+   "n_new": 354,
+   "sh": 0.0056
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Figma",
+   "n_new": 354,
+   "sh": 0.0028
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Distributed systems",
+   "n_new": 354,
+   "sh": 0.0311
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Go",
+   "n_new": 354,
+   "sh": 0.0424
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Databricks",
+   "n_new": 354,
+   "sh": 0.0198
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "GCP",
+   "n_new": 354,
+   "sh": 0.0226
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "CI/CD",
+   "n_new": 354,
+   "sh": 0.048
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "R",
+   "n_new": 354,
+   "sh": 0.0141
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Elasticsearch",
+   "n_new": 354,
+   "sh": 0.0056
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Python",
+   "n_new": 354,
+   "sh": 0.1328
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "MongoDB",
+   "n_new": 354,
+   "sh": 0.0056
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "TypeScript",
+   "n_new": 354,
+   "sh": 0.0452
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "React",
+   "n_new": 354,
+   "sh": 0.0424
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Excel",
+   "n_new": 354,
+   "sh": 0.0791
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Node.js",
+   "n_new": 354,
+   "sh": 0.0169
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Agile/Scrum",
+   "n_new": 354,
+   "sh": 0.0452
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Microservices",
+   "n_new": 354,
+   "sh": 0.0141
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "SQL",
+   "n_new": 354,
+   "sh": 0.0763
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "LLMs / GenAI",
+   "n_new": 354,
+   "sh": 0.1102
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "TensorFlow",
+   "n_new": 354,
+   "sh": 0.0056
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Jira",
+   "n_new": 354,
+   "sh": 0.0198
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Power BI",
+   "n_new": 354,
+   "sh": 0.0254
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Kafka",
+   "n_new": 354,
+   "sh": 0.0113
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "MySQL",
+   "n_new": 354,
+   "sh": 0.0113
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Looker",
+   "n_new": 354,
+   "sh": 0.0085
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "DynamoDB",
+   "n_new": 354,
+   "sh": 0.0056
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Azure",
+   "n_new": 354,
+   "sh": 0.0226
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "Streaming",
+   "n_new": 354,
+   "sh": 0.0198
+  },
+  {
+   "week": "2026-12-28",
+   "skill": "MLOps",
+   "n_new": 354,
+   "sh": 0.0028
   }
  ],
  "meta": {
-  "n": 14109,
-  "companies": 228,
-  "last": "2026-12-31",
+  "n": 13822,
+  "companies": 230,
+  "last": "2027-01-01",
   "skills": 85
  },
- "built": "2026-12-31T12:46+00:00"
+ "built": "2027-01-01T12:45+00:00"
 }
